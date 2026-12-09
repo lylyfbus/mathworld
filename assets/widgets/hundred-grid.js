@@ -63,7 +63,7 @@ class HundredGrid extends HTMLElement {
           row.className = 'w-row hg-' + key;
           const label = document.createElement('span');
           label.className = 'hg-label';
-          label.innerHTML = key === 'a' ? T('蓝色的列', 'Blue columns') : T('黄色的行', 'Yellow rows');
+          label.dataset.key = key;
           row.append(label, button('−', 'less', () => this.bump(key, -1)), button('+', 'more', () => this.bump(key, 1)));
           this.append(row);
         }
@@ -126,6 +126,9 @@ class HundredGrid extends HTMLElement {
       const x = div(String(this.a), '10');
       const y = div(String(this.b), '10');
       this.caption.innerHTML = `${x} × ${y} = ${frac(this.a * this.b, 100)} = ${this.value}`;
+      for (const label of this.querySelectorAll('.hg-label')) {
+        label.innerHTML = label.dataset.key === 'a' ? T(`宽（蓝色）${x}`, `Width (blue) ${x}`) : T(`高（黄色）${y}`, `Height (yellow) ${y}`);
+      }
     } else {
       this.caption.innerHTML = `${frac(this.n, this.unit)} = ${this.value}`;
     }

@@ -348,7 +348,7 @@ mq-hundred-grid { display: grid; gap: 10px; justify-items: center; width: min(10
 .hg-cell.ca { background: #8ec5e8; }
 .hg-cell.cb { background: #f6d76b; }
 .hg-cell.both { background: #3f9d6b; }
-.hg-label { font-weight: 700; font-size: 0.9em; min-width: 6.5em; text-align: right; }
+.hg-label { font-weight: 700; font-size: 0.9em; min-width: 9em; text-align: right; }
 .hg-a .hg-label { color: #24699c; }
 .hg-b .hg-label { color: #8a6a00; }
 
