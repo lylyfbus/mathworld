@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 以内的减法 · Subtraction within 10</title>
+<link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body class="g1" data-lesson="g1-subtraction-within-10">
+
+<header class="lesson-head">
+  <div class="crumb"><a href="../index.html"><span lang="zh">← 全部课程</span><span lang="en">← All lessons</span></a></div>
+  <h1><span lang="zh">10 以内的减法</span><span lang="en">Subtraction within 10</span></h1>
+  <button class="lang-toggle" type="button"></button>
+  <p class="meta"><span lang="zh">一年级 · 约 30 分钟</span><span lang="en">Grade 1 · about 30 minutes</span></p>
+</header>
+
+<nav class="progress" aria-label="Progress"></nav>
+
+<main>
+
+<section class="goals">
+  <h2><span lang="zh">这节课学什么</span><span lang="en">What we will learn</span></h2>
+  <ul lang="zh">
+    <li>减法就是从里面拿走一部分</li>
+    <li>知道整体和一部分，找出另一部分</li>
+    <li>倒着数来做减法</li>
+    <li>三个数能写出四道算式</li>
+  </ul>
+  <ul lang="en">
+    <li>Subtracting means taking a part away</li>
+    <li>Knowing the whole and one part, find the other part</li>
+    <li>Count back to subtract</li>
+    <li>Three numbers give four number sentences</li>
+  </ul>
+</section>
+
+<!-- 1 -->
+<section class="kp" id="kp1">
+  <h2><span class="num">1</span><span lang="zh">减法是"拿走"</span><span lang="en">Subtracting Means Taking Away</span></h2>
+  <div class="explain">
+    <p lang="zh">盘子里有 7 块饼干，吃掉 2 块，还剩几块？</p>
+    <p lang="en">There are 7 cookies on a plate. We eat 2. How many are left?</p>
+    <p lang="zh">从里面拿走一部分，求还剩多少，就用<span class="term">减法</span>。</p>
+    <p lang="en">When we take a part away and ask how many are left, we <span class="term">subtract</span>.</p>
+    <p><span class="eq">7 − 2 = 5</span></p>
+    <p class="key" lang="zh">读作："7 减 2 等于 5"。"−" 是减号。</p>
+    <p class="key" lang="en">We say: "7 minus 2 equals 5". "−" is the minus sign.</p>
+  </div>
+  <div class="visual">
+    <mq-ten-frame a="7" mode="remove" caption></mq-ten-frame>
+    <p class="try" lang="zh">点一下圆片就是拿走它。拿走 2 个，看看算式。</p>
+    <p class="try" lang="en">Tap a counter to take it away. Take away 2 and read the number sentence.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">在上面的十格板上按"重来"，再拿走 3 个。还剩几个？</p>
+      <p lang="en">Press Reset on the ten frame above, then take away 3. How many are left?</p>
+      <span class="eq">7 − 3 =</span>
+      <mq-fill answer="4" expr="7-3" hint-zh="拿走 3 个以后，数一数还没被划掉的圆片。" hint-en="After taking 3 away, count the counters that are not crossed out."></mq-fill>
+    </div>
+    <div class="q">
+      <p lang="zh">这里有 9 个圆片。拿走 4 个，再按"检查"。</p>
+      <p lang="en">Here are 9 counters. Take away 4, then press Check.</p>
+      <mq-ten-frame id="frame1" a="9" mode="remove"></mq-ten-frame>
+      <mq-task for="frame1" answer="5" expr="9-4" hint-zh="要划掉正好 4 个。点错了可以再点一下放回去。" hint-en="Cross out exactly 4. Tap a counter again to put it back."></mq-task>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">用零食、玩具演"吃掉""送走"的小故事，让孩子说出完整的句子："7 个拿走 2 个，还剩 5 个，7 减 2 等于 5。"常见问题：把被拿走的数当成答案。可以追问："问的是拿走的，还是剩下的？"</p>
+    <p lang="en">Act out little stories of eating or giving away with snacks and toys. Have your child say the whole sentence: "7 take away 2 leaves 5. 7 minus 2 equals 5." A common mistake is to answer with the number taken away. Ask: "Is the question about what left, or what is left?"</p>
+  </details>
+</section>
+
+<!-- 2 -->
+<section class="kp" id="kp2">
+  <h2><span class="num">2</span><span lang="zh">用分与合做减法</span><span lang="en">Subtract with a Number Bond</span></h2>
+  <div class="explain">
+    <p lang="zh">8 分成 3 和 5。从 8 里拿走 3 这一部分，剩下的就是另一部分 5。</p>
+    <p lang="en">8 splits into 3 and 5. Take the part 3 away from 8, and the other part, 5, is left.</p>
+    <p><span class="eq">8 − 3 = 5</span></p>
+    <p class="key" lang="zh">减法就是：知道整体和一部分，找另一部分。</p>
+    <p class="key" lang="en">Subtracting is: we know the whole and one part, and we find the other part.</p>
+  </div>
+  <div class="visual">
+    <mq-number-bond whole="8" a="3" b="5" readonly></mq-number-bond>
+    <p class="try" lang="zh">上面的 8 是整体，下面的 3 和 5 是两个部分。</p>
+    <p class="try" lang="en">The 8 on top is the whole. The 3 and 5 below are the two parts.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">算 6 − 4：6 是整体，4 是一部分。另一部分是几？</p>
+      <p lang="en">Find 6 − 4: 6 is the whole and 4 is one part. What is the other part?</p>
+      <mq-number-bond id="bond1" whole="6" a="4" b="?"></mq-number-bond>
+      <mq-task for="bond1" answer="2" expr="6-4" hint-zh="4 和几合起来是 6？" hint-en="4 and what make 6?"></mq-task>
+    </div>
+    <div class="q">
+      <span class="eq">10 − 7 =</span>
+      <mq-fill answer="3" expr="10-7" hint-zh="想一想凑十：7 和几是好朋友？" hint-en="Think of making 10: what is the partner of 7?"></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">这是新加坡数学最看重的想法：减法不是一种新运算，而是"找缺少的那部分"。孩子熟悉数的分与合之后，减法几乎不用另外学。做题时多问："整体是几？已经知道的一部分是几？"</p>
+    <p lang="en">This is the idea Singapore-style maths cares about most: subtraction is not a new operation, it is "finding the missing part". Once number bonds are familiar, subtraction needs little extra teaching. Keep asking: "What is the whole? Which part do we already know?"</p>
+  </details>
+</section>
+
+<!-- 3 -->
+<section class="kp" id="kp3">
+  <h2><span class="num">3</span><span lang="zh">倒着数</span><span lang="en">Counting Back</span></h2>
+  <div class="explain">
+    <p lang="zh">减去的数很小（1、2、3）时，可以倒着数。</p>
+    <p lang="en">When we subtract a small number (1, 2 or 3), we can count back.</p>
+    <p class="key" lang="zh">算 9 − 3：把 9 记在心里，往回数 3 个：8、7、6。所以 9 − 3 = 6。</p>
+    <p class="key" lang="en">For 9 − 3: keep 9 in your head and count back 3: 8, 7, 6. So 9 − 3 = 6.</p>
+    <p lang="zh">在数线上，小青蛙往回跳：每跳一步就是少 1。</p>
+    <p lang="en">On the number line the frog jumps back: each jump is 1 less.</p>
+  </div>
+  <div class="visual">
+    <mq-number-line min="0" max="10" start="9" dir="back"></mq-number-line>
+    <p class="try" lang="zh">青蛙在 9。让它往回跳 3 步，边跳边数。</p>
+    <p class="try" lang="en">The frog is on 9. Make it jump back 3 times and count each jump.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <span class="eq">9 − 3 =</span>
+      <mq-fill answer="6" expr="9-3" hint-zh="青蛙从 9 出发，往回跳 3 步，停在哪个数上？" hint-en="The frog starts on 9 and jumps back 3 times. Where does it land?"></mq-fill>
+    </div>
+    <div class="q">
+      <p lang="zh">算 7 − 2：青蛙从 7 出发。让它跳到答案上，再按"检查"。</p>
+      <p lang="en">Find 7 − 2: the frog starts on 7. Make it jump to the answer, then press Check.</p>
+      <mq-number-line id="line1" min="0" max="10" start="7" dir="back"></mq-number-line>
+      <mq-task for="line1" answer="5" expr="7-2" hint-zh="减 2 就是往回跳 2 步。" hint-en="Subtracting 2 means 2 jumps back."></mq-task>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">倒着数只适合减 1、2、3。减的数大时（比如 9 − 7），用分与合更快：7 和几是 9？常见问题：把起点也数进去，9 − 3 数成"9、8、7"。平时可以多练从 10 倒数到 0。</p>
+    <p lang="en">Counting back only suits subtracting 1, 2 or 3. For bigger numbers (like 9 − 7), a number bond is faster: 7 and what make 9? A common mistake is counting the starting number, so 9 − 3 becomes "9, 8, 7". Practise counting down from 10 to 0 in daily life.</p>
+  </details>
+</section>
+
+<!-- 4 -->
+<section class="kp" id="kp4">
+  <h2><span class="num">4</span><span lang="zh">加减是一家</span><span lang="en">Fact Families</span></h2>
+  <div class="explain">
+    <p lang="zh">3、4、7 这三个数是一家人。用它们可以写出四道算式：</p>
+    <p lang="en">The numbers 3, 4 and 7 are a family. They give four number sentences:</p>
+    <p class="key">
+      <span class="eq">3 + 4 = 7</span>　<span class="eq">4 + 3 = 7</span><br>
+      <span class="eq">7 − 3 = 4</span>　<span class="eq">7 − 4 = 3</span>
+    </p>
+    <p lang="zh">所以会做加法，就会做减法：想 7 − 4，就想"4 加几等于 7"。</p>
+    <p lang="en">So if you can add, you can subtract: for 7 − 4, think "4 plus what equals 7?"</p>
+  </div>
+  <div class="visual">
+    <mq-number-bond whole="7" a="3" b="4" readonly></mq-number-bond>
+    <p class="try" lang="zh">一张分合图，藏着四道算式。</p>
+    <p class="try" lang="en">One number bond hides four number sentences.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">已经知道 2 + 6 = 8，那么</p>
+      <p lang="en">We know 2 + 6 = 8. So</p>
+      <span class="eq">8 − 6 =</span>
+      <mq-fill answer="2" expr="8-6" hint-zh="2、6、8 是一家。8 拿走 6，剩下的是另一个数。" hint-en="2, 6 and 8 are a family. Take 6 from 8 and the other number is left."></mq-fill>
+    </div>
+    <div class="q">
+      <p lang="zh">哪一道算式和 5 + 4 = 9 是一家？</p>
+      <p lang="en">Which number sentence is in the same family as 5 + 4 = 9?</p>
+      <mq-choice hint-zh="一家人用的是同样的三个数：5、4、9。" hint-en="A family uses the same three numbers: 5, 4 and 9.">
+        <button>9 − 3 = 6</button>
+        <button>5 − 4 = 1</button>
+        <button data-correct>9 − 5 = 4</button>
+      </mq-choice>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">让孩子看着一张分合图，自己说出四道算式。熟练之后，减法口算就变成了"想加法"。常见问题：把减法也交换，写成 3 − 7。提醒孩子：减法总是从整体（最大的数）开始。</p>
+    <p lang="en">Show one number bond and let your child say all four sentences. With practice, mental subtraction becomes "think addition". A common mistake is swapping the subtraction too and writing 3 − 7. Remind your child that subtraction always starts from the whole, the biggest number.</p>
+  </details>
+</section>
+
+<!-- advanced -->
+<section class="kp advanced" id="adv">
+  <h2><span class="num">★</span><span lang="zh">拔高：缺了哪个数？多几个？</span><span lang="en">Challenge: Missing Numbers and "How Many More"</span><span class="tag"><span lang="zh">选做</span><span lang="en">Optional</span></span></h2>
+  <div class="explain">
+    <p lang="zh">减法算式里也会缺数：</p>
+    <p lang="en">A number can be missing in a subtraction too:</p>
+    <p><span class="eq">□ − 3 = 4</span>　　<span class="eq">8 − □ = 5</span></p>
+    <p class="key" lang="zh">先找整体。□ − 3 = 4 里，□ 是整体：3 和 4 合起来是几？<br>8 − □ = 5 里，8 是整体：8 分成 5 和几？</p>
+    <p class="key" lang="en">Find the whole first. In □ − 3 = 4, □ is the whole: what do 3 and 4 make?<br>In 8 − □ = 5, 8 is the whole: 8 splits into 5 and what?</p>
+    <p lang="zh">减法还能用来<span class="term">比较</span>：红色有 7 个，黄色有 4 个。一个对一个排好，红色多出来的就是 7 − 4。</p>
+    <p lang="en">We also subtract to <span class="term">compare</span>: 7 red and 4 yellow. Match them one to one. The extra red ones are 7 − 4.</p>
+  </div>
+  <div class="visual">
+    <div class="pair">
+      <mq-ten-frame a="7" readonly></mq-ten-frame>
+      <mq-ten-frame b="4" readonly></mq-ten-frame>
+    </div>
+    <p class="try" lang="zh">红色比黄色多几个？一个对一个看一看。</p>
+    <p class="try" lang="en">How many more red than yellow? Match them one to one.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <span class="eq">□ − 3 = 4，□ =</span>
+      <mq-fill answer="7" expr="3+4" hint-zh="□ 是整体。把拿走的 3 和剩下的 4 合起来。" hint-en="□ is the whole. Put the 3 taken away and the 4 left back together."></mq-fill>
+    </div>
+    <div class="q">
+      <p lang="zh">红色有 7 个，黄色有 4 个。红色比黄色多几个？</p>
+      <p lang="en">There are 7 red and 4 yellow. How many more red than yellow?</p>
+      <mq-fill answer="3" expr="7-4" hint-zh="从 4 接着数到 7：5、6、7。数了几个？" hint-en="Count on from 4 to 7: 5, 6, 7. How many did you count?"></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">"多几个"对一年级孩子是真的难，因为没有东西被拿走。一定要用实物排成两排、一个对一个，让孩子看见"多出来的那一段"。这部分觉得难可以先跳过，过几天再回来。</p>
+    <p lang="en">"How many more" is truly hard in Grade 1 because nothing is taken away. Line up real objects in two rows, one to one, so your child can see the extra part. If this section feels hard, skip it and come back in a few days.</p>
+  </details>
+</section>
+
+<!-- capstone -->
+<section class="kp capstone" id="cap">
+  <h2><span class="num">🏁</span><span lang="zh">综合练习</span><span lang="en">Putting It Together</span></h2>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">池塘里有 8 只鸭子，游走了 5 只。池塘里还有几只鸭子？</p>
+      <p lang="en">There are 8 ducks in a pond. 5 swim away. How many ducks are still in the pond?</p>
+      <mq-fill answer="3" expr="8-5" hint-zh="8 是整体，游走的 5 是一部分。5 和几合起来是 8？" hint-en="8 is the whole and the 5 that left is one part. 5 and what make 8?"></mq-fill>
+      <span lang="zh">只</span><span lang="en">ducks</span>
+    </div>
+    <div class="q">
+      <p lang="zh">朵朵有 6 张贴纸。妈妈又给了她 3 张，然后她送给弟弟 2 张。朵朵现在有几张贴纸？</p>
+      <p lang="en">Mia has 6 stickers. Mum gives her 3 more. Then she gives 2 to her brother. How many stickers does Mia have now?</p>
+      <mq-fill answer="7" expr="6+3-2" hint-zh="分两步：先算 6 + 3，再从结果里拿走 2。" hint-en="Two steps: first find 6 + 3, then take 2 away from that."></mq-fill>
+      <span lang="zh">张</span><span lang="en">stickers</span>
+    </div>
+  </div>
+</section>
+
+<section class="summary">
+  <h2><span lang="zh">小结</span><span lang="en">Summary</span></h2>
+  <ul lang="zh">
+    <li>减法是从整体里拿走一部分：7 − 2 = 5。</li>
+    <li>知道整体和一部分，就能找到另一部分。</li>
+    <li>减 1、2、3 时可以倒着数。</li>
+    <li>加减是一家：3 + 4 = 7，所以 7 − 3 = 4，7 − 4 = 3。</li>
+    <li>减法总是从整体开始。</li>
+  </ul>
+  <ul lang="en">
+    <li>Subtracting takes a part away from the whole: 7 − 2 = 5.</li>
+    <li>Knowing the whole and one part, we can find the other part.</li>
+    <li>Count back to subtract 1, 2 or 3.</li>
+    <li>Fact family: 3 + 4 = 7, so 7 − 3 = 4 and 7 − 4 = 3.</li>
+    <li>Subtraction always starts from the whole.</li>
+  </ul>
+  <button class="btn ghost reset-lesson" type="button"><span lang="zh">重新做一遍</span><span lang="en">Start over</span></button>
+</section>
+
+</main>
+<script type="module" src="../assets/core/lesson.js"></script>
+</body>
+</html>

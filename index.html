@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数学课 · Math Lessons</title>
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="home">
+  <header class="home-head">
+    <div>
+      <h1><span lang="zh">数学课</span><span lang="en">Math Lessons</span></h1>
+      <p lang="zh">每节课一个重点，动手试一试，再做几道题。</p>
+      <p lang="en">One focus per lesson. Try it with your hands, then solve a few problems.</p>
+    </div>
+    <button class="lang-toggle" type="button"></button>
+  </header>
+
+  <section class="grade">
+    <h2><span lang="zh">一年级</span><span lang="en">Grade 1</span></h2>
+    <div class="cards">
+      <a class="card" style="--c:#e4572e" href="lessons/g1-addition-within-10.html" data-lesson="g1-addition-within-10">
+        <h3><span lang="zh">10 以内的加法</span><span lang="en">Addition within 10</span></h3>
+        <span class="mins"><span lang="zh">约 30 分钟</span><span lang="en">About 30 minutes</span></span>
+        <span class="prog"></span>
+      </a>
+      <a class="card" style="--c:#e4572e" href="lessons/g1-subtraction-within-10.html" data-lesson="g1-subtraction-within-10">
+        <h3><span lang="zh">10 以内的减法</span><span lang="en">Subtraction within 10</span></h3>
+        <span class="mins"><span lang="zh">约 30 分钟</span><span lang="en">About 30 minutes</span></span>
+        <span class="prog"></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="grade">
+    <h2><span lang="zh">四年级</span><span lang="en">Grade 4</span></h2>
+    <div class="cards">
+      <a class="card" style="--c:#1d7a8c" href="lessons/g4-decimals.html" data-lesson="g4-decimals">
+        <h3><span lang="zh">小数</span><span lang="en">Decimals</span></h3>
+        <span class="mins"><span lang="zh">约 30 分钟</span><span lang="en">About 30 minutes</span></span>
+        <span class="prog"></span>
+      </a>
+      <a class="card" style="--c:#1d7a8c" href="lessons/g4-decimal-operations.html" data-lesson="g4-decimal-operations">
+        <h3><span lang="zh">小数四则运算</span><span lang="en">Operations with Decimals</span></h3>
+        <span class="mins"><span lang="zh">约 30 分钟</span><span lang="en">About 30 minutes</span></span>
+        <span class="prog"></span>
+      </a>
+    </div>
+  </section>
+</div>
+
+<script type="module">
+  import { initLang, T } from './assets/core/i18n.js';
+  import { readProgress } from './assets/core/progress.js';
+
+  initLang();
+  for (const card of document.querySelectorAll('.card[data-lesson]')) {
+    const { solved, total } = readProgress(card.dataset.lesson);
+    const el = card.querySelector('.prog');
+    if (!total || solved.length === 0) continue;
+    const all = solved.length >= total;
+    el.classList.toggle('done', all);
+    el.innerHTML = all
+      ? T('✓ 已完成', '✓ Finished')
+      : T(`已做 ${solved.length} / ${total} 题`, `${solved.length} of ${total} problems done`);
+  }
+</script>
+</body>
+</html>

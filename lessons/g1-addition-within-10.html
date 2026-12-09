@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 以内的加法 · Addition within 10</title>
+<link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body class="g1" data-lesson="g1-addition-within-10">
+
+<header class="lesson-head">
+  <div class="crumb"><a href="../index.html"><span lang="zh">← 全部课程</span><span lang="en">← All lessons</span></a></div>
+  <h1><span lang="zh">10 以内的加法</span><span lang="en">Addition within 10</span></h1>
+  <button class="lang-toggle" type="button"></button>
+  <p class="meta"><span lang="zh">一年级 · 约 30 分钟</span><span lang="en">Grade 1 · about 30 minutes</span></p>
+</header>
+
+<nav class="progress" aria-label="Progress"></nav>
+
+<main>
+
+<section class="goals">
+  <h2><span lang="zh">这节课学什么</span><span lang="en">What we will learn</span></h2>
+  <ul lang="zh">
+    <li>一个数可以分成两部分</li>
+    <li>加法就是把两部分合起来</li>
+    <li>从大数开始，接着往后数</li>
+    <li>两个数换个位置，和不变</li>
+  </ul>
+  <ul lang="en">
+    <li>A number can be split into two parts</li>
+    <li>Adding means putting two parts together</li>
+    <li>Start from the bigger number and count on</li>
+    <li>Swap the two numbers and the total stays the same</li>
+  </ul>
+</section>
+
+<!-- 1 -->
+<section class="kp" id="kp1">
+  <h2><span class="num">1</span><span lang="zh">数的分与合</span><span lang="en">Number Bonds</span></h2>
+  <div class="explain">
+    <p lang="zh">这里有 5 个圆片：2 个红色，3 个黄色。</p>
+    <p lang="en">Here are 5 counters: 2 red and 3 yellow.</p>
+    <p class="key" lang="zh">5 可以分成 2 和 3。2 和 3 合起来是 5。</p>
+    <p class="key" lang="en">5 splits into 2 and 3. 2 and 3 make 5.</p>
+    <p lang="zh">我们把它画成<span class="term">数的分合图</span>：上面是整体，下面是两个部分。</p>
+    <p lang="en">We draw it as a <span class="term">number bond</span>: the whole on top, the two parts below.</p>
+  </div>
+  <div class="visual">
+    <div class="pair">
+      <mq-ten-frame a="2" b="3" colors="2"></mq-ten-frame>
+      <mq-number-bond whole="5" a="2" b="3" readonly></mq-number-bond>
+    </div>
+    <p class="try" lang="zh">点一点格子，放上或拿走圆片。5 还能怎么分？</p>
+    <p class="try" lang="en">Tap the boxes to add or remove counters. What other ways can you split 5?</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">5 分成 2 和几？按 + 和 − 选出答案。</p>
+      <p lang="en">5 splits into 2 and what? Use + and − to choose.</p>
+      <mq-number-bond id="bond1" whole="5" a="2" b="?"></mq-number-bond>
+      <mq-task for="bond1" answer="3" expr="5-2" hint-zh="5 个圆片里有 2 个红色，数一数黄色有几个。" hint-en="There are 5 counters and 2 are red. Count the yellow ones."></mq-task>
+    </div>
+    <div class="q">
+      <span lang="zh">7 可以分成 4 和</span><span lang="en">7 splits into 4 and</span>
+      <mq-fill answer="3" expr="7-4" hint-zh="先数出 7 根手指，收起 4 根，还剩几根？" hint-en="Hold up 7 fingers. Put 4 down. How many are still up?"></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">分与合是加减法的基础，不用急着写算式。用积木、葡萄干等实物反复问："7 个，我藏起 4 个，还有几个？"常见问题：孩子只会从 1 开始数，记不住分法。多玩几次，先熟练 5 以内的分法。</p>
+    <p lang="en">Number bonds are the base for adding and subtracting, so there is no rush to write equations. Use blocks or raisins and ask: "There are 7. I hide 4. How many are left?" A common hurdle: the child recounts from 1 each time. Play often, and master the bonds of numbers up to 5 first.</p>
+  </details>
+</section>
+
+<!-- 2 -->
+<section class="kp" id="kp2">
+  <h2><span class="num">2</span><span lang="zh">加法是"合起来"</span><span lang="en">Adding Means Putting Together</span></h2>
+  <div class="explain">
+    <p lang="zh">把两部分合起来，求一共有多少，就用<span class="term">加法</span>。</p>
+    <p lang="en">When we put two parts together to find how many in all, we <span class="term">add</span>.</p>
+    <p><span class="eq">3 + 2 = 5</span></p>
+    <p class="key" lang="zh">读作："3 加 2 等于 5"。"+" 是加号，"=" 是等号。</p>
+    <p class="key" lang="en">We say: "3 plus 2 equals 5". "+" is the plus sign. "=" is the equals sign.</p>
+  </div>
+  <div class="visual">
+    <mq-ten-frame a="3" b="2" colors="2" caption></mq-ten-frame>
+    <p class="try" lang="zh">先选颜色，再点格子。看看下面的算式怎么变。</p>
+    <p class="try" lang="en">Pick a colour, then tap the boxes. Watch the number sentence change.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">在上面的十格板上摆出 4 个红色、3 个黄色。一共有几个？</p>
+      <p lang="en">On the ten frame above, show 4 red and 3 yellow. How many in all?</p>
+      <span class="eq">4 + 3 =</span>
+      <mq-fill answer="7" expr="4+3" hint-zh="把红色和黄色的圆片一个一个全数一遍。" hint-en="Count all the red and yellow counters one by one."></mq-fill>
+    </div>
+    <div class="q">
+      <span class="eq">2 + 6 =</span>
+      <mq-fill answer="8" expr="2+6" hint-zh="摆 2 个红色、6 个黄色，再数一共几个。" hint-en="Show 2 red and 6 yellow, then count them all."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">让孩子边摆边说完整的句子："3 个和 2 个合起来是 5 个，3 加 2 等于 5。"会说比会写更重要。常见问题：把 "=" 理解成"写答案的地方"。可以强调：等号两边一样多。</p>
+    <p lang="en">Have your child say the whole sentence while placing counters: "3 and 2 make 5. 3 plus 2 equals 5." Saying it matters more than writing it. A common mistake is to read "=" as "the answer goes here". Stress that both sides of the equals sign are the same amount.</p>
+  </details>
+</section>
+
+<!-- 3 -->
+<section class="kp" id="kp3">
+  <h2><span class="num">3</span><span lang="zh">接着数</span><span lang="en">Counting On</span></h2>
+  <div class="explain">
+    <p lang="zh">算 6 + 3，不用从 1 开始数。</p>
+    <p lang="en">To find 6 + 3, we do not need to start from 1.</p>
+    <p class="key" lang="zh">把 6 记在心里，接着往后数 3 个：7、8、9。所以 6 + 3 = 9。</p>
+    <p class="key" lang="en">Keep 6 in your head and count on 3 more: 7, 8, 9. So 6 + 3 = 9.</p>
+    <p lang="zh">小青蛙在<span class="term">数线</span>上帮我们数：每跳一步就是多 1。</p>
+    <p lang="en">The frog helps us count on the <span class="term">number line</span>: each jump is 1 more.</p>
+  </div>
+  <div class="visual">
+    <mq-number-line min="0" max="10" start="6"></mq-number-line>
+    <p class="try" lang="zh">青蛙在 6。让它往前跳 3 步，边跳边数。</p>
+    <p class="try" lang="en">The frog is on 6. Make it jump on 3 times and count each jump.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <span class="eq">6 + 3 =</span>
+      <mq-fill answer="9" expr="6+3" hint-zh="青蛙从 6 出发，跳 3 步，停在哪个数上？" hint-en="The frog starts on 6 and jumps 3 times. Where does it land?"></mq-fill>
+    </div>
+    <div class="q">
+      <p lang="zh">算 5 + 4：青蛙从 5 出发。让它跳到答案上，再按"检查"。</p>
+      <p lang="en">Find 5 + 4: the frog starts on 5. Make it jump to the answer, then press Check.</p>
+      <mq-number-line id="line1" min="0" max="10" start="5"></mq-number-line>
+      <mq-task for="line1" answer="9" expr="5+4" hint-zh="加 4 就是跳 4 步。看看下面写着跳了几步。" hint-en="Adding 4 means 4 jumps. Look at how many jumps it shows."></mq-task>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">关键是"从大数开始"：算 2 + 7 时从 7 接着数 2 个更快（下一个知识点会说明为什么可以这样）。常见问题：把起点也数进去，6 + 3 数成"6、7、8"。提醒孩子：先说"6"，跳了才开始数。</p>
+    <p lang="en">The key is to start from the bigger number: for 2 + 7, count on 2 from 7 (the next point shows why this is allowed). A common mistake is counting the starting number too, so 6 + 3 becomes "6, 7, 8". Remind your child: say "6" first, and only count after a jump.</p>
+  </details>
+</section>
+
+<!-- 4 -->
+<section class="kp" id="kp4">
+  <h2><span class="num">4</span><span lang="zh">换个位置，和不变</span><span lang="en">Turn-Around Facts</span></h2>
+  <div class="explain">
+    <p lang="zh">3 个红色加 4 个黄色是 7 个。让它们换个位置，4 个黄色加 3 个红色，还是 7 个。</p>
+    <p lang="en">3 red and 4 yellow make 7. Let them swap places: 4 yellow and 3 red still make 7.</p>
+    <p class="key"><span class="eq">3 + 4 = 4 + 3</span></p>
+    <p lang="zh">两个数交换位置，合起来的总数不变。</p>
+    <p lang="en">When two numbers swap places, the total stays the same.</p>
+  </div>
+  <div class="visual">
+    <mq-ten-frame a="3" b="4" caption flip readonly></mq-ten-frame>
+    <p class="try" lang="zh">按"交换位置"，圆片的总数变了吗？</p>
+    <p class="try" lang="en">Press "Swap places". Did the number of counters change?</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">已经知道 3 + 4 = 7，那么</p>
+      <p lang="en">We know 3 + 4 = 7. So</p>
+      <span class="eq">4 + 3 =</span>
+      <mq-fill answer="7" expr="4+3" hint-zh="只是换了位置，总数没有变。" hint-en="The numbers only swapped places. The total did not change."></mq-fill>
+    </div>
+    <div class="q">
+      <p lang="zh">哪一个和 2 + 7 一样多？</p>
+      <p lang="en">Which one is the same as 2 + 7?</p>
+      <mq-choice hint-zh="找出把 2 和 7 换了位置的那一个。" hint-en="Find the one where 2 and 7 swapped places.">
+        <button>2 + 2</button>
+        <button data-correct>7 + 2</button>
+        <button>7 + 7</button>
+      </mq-choice>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">这是加法交换律，但不用告诉孩子这个名字。它的用处是：遇到 2 + 7，可以当成 7 + 2，从 7 接着数 2 个。可以拿两种颜色的积木排成一排，让孩子从两头各数一遍，发现总数一样。</p>
+    <p lang="en">This is the commutative property of addition, but the name is not needed yet. Its use: 2 + 7 can be read as 7 + 2, so we count on 2 from 7. Line up blocks of two colours and let your child count from each end to see the total is the same.</p>
+  </details>
+</section>
+
+<!-- advanced -->
+<section class="kp advanced" id="adv">
+  <h2><span class="num">★</span><span lang="zh">拔高：缺了哪个数？</span><span lang="en">Challenge: What Is Missing?</span><span class="tag"><span lang="zh">选做</span><span lang="en">Optional</span></span></h2>
+
+  <h3 class="sub"><span lang="zh">① 算式里缺了一个数</span><span lang="en">① A number is missing</span></h3>
+  <div class="explain">
+    <p lang="zh">有时候不是问"一共是几"，而是中间缺了一个数：</p>
+    <p lang="en">Sometimes we are not asked "how many in all". A number in the middle is missing:</p>
+    <p><span class="eq">3 + □ = 8</span></p>
+    <p class="key" lang="zh">这是在问：8 分成 3 和几？整体是 8，一部分是 3，找另一部分。</p>
+    <p class="key" lang="en">This asks: 8 splits into 3 and what? The whole is 8, one part is 3, and we find the other part.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">3 + □ = 8。按 + 和 − 找出 □ 里的数。</p>
+      <p lang="en">3 + □ = 8. Use + and − to find the number in □.</p>
+      <mq-number-bond id="bond2" whole="8" a="3" b="?"></mq-number-bond>
+      <mq-task for="bond2" answer="5" expr="8-3" hint-zh="从 3 接着数到 8：4、5、6、7、8，数了几个？" hint-en="Count on from 3 to 8: 4, 5, 6, 7, 8. How many did you count?"></mq-task>
+    </div>
+  </div>
+
+  <h3 class="sub"><span lang="zh">② 最常用的一种：凑十</span><span lang="en">② The most useful kind: making 10</span></h3>
+  <div class="explain">
+    <p lang="zh">同样是缺数的算式，如果整体是 10，就叫<span class="term">凑十</span>：</p>
+    <p lang="en">It is the same kind of question. When the whole is 10, we call it <span class="term">making 10</span>:</p>
+    <p><span class="eq">6 + □ = 10</span></p>
+    <p class="key" lang="zh">十格板正好有 10 格。放了 6 个，空着的格子数就是还差几个。</p>
+    <p class="key" lang="en">A ten frame has exactly 10 boxes. With 6 counters in it, the empty boxes show how many more we need.</p>
+  </div>
+  <div class="visual">
+    <mq-ten-frame a="6" readonly></mq-ten-frame>
+    <p class="try" lang="zh">这里有 6 个圆片。数一数空格，还差几个到 10？</p>
+    <p class="try" lang="en">There are 6 counters. Count the empty boxes. How many more to make 10?</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <span class="eq">6 + □ = 10，□ =</span>
+      <mq-fill answer="4" expr="10-6" hint-zh="数一数上面十格板里的空格。" hint-en="Count the empty boxes in the ten frame above."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">凑十（1 和 9、2 和 8、3 和 7、4 和 6、5 和 5）是以后做 20 以内进位加法的关键，值得背熟。可以玩"我说一个数，你说它的好朋友"的游戏。这一部分孩子觉得难可以先跳过，过几天再回来。</p>
+    <p lang="en">The pairs that make 10 (1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5) are the key to adding past 10 later, so they are worth knowing by heart. Play "I say a number, you say its partner". If this part feels hard, skip it and come back in a few days.</p>
+  </details>
+</section>
+
+<!-- capstone -->
+<section class="kp capstone" id="cap">
+  <h2><span class="num">🏁</span><span lang="zh">综合练习</span><span lang="en">Putting It Together</span></h2>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">乐乐有 4 辆红色小汽车和 5 辆蓝色小汽车。他一共有几辆小汽车？</p>
+      <p lang="en">Leo has 4 red toy cars and 5 blue toy cars. How many toy cars does he have in all?</p>
+      <mq-fill answer="9" expr="4+5" hint-zh="合起来用加法。从 5 开始，接着数 4 个。" hint-en="Putting together means adding. Start at 5 and count on 4."></mq-fill>
+      <span lang="zh">辆</span><span lang="en">cars</span>
+    </div>
+    <div class="q">
+      <p lang="zh">树上有 7 只小鸟，又飞来了几只，现在树上有 10 只。飞来了几只？</p>
+      <p lang="en">There are 7 birds in a tree. Some more fly in. Now there are 10 birds. How many flew in?</p>
+      <mq-fill answer="3" expr="10-7" hint-zh="7 + □ = 10。7 再添几个凑成 10？" hint-en="7 + □ = 10. How many more does 7 need to make 10?"></mq-fill>
+      <span lang="zh">只</span><span lang="en">birds</span>
+    </div>
+  </div>
+</section>
+
+<section class="summary">
+  <h2><span lang="zh">小结</span><span lang="en">Summary</span></h2>
+  <ul lang="zh">
+    <li>一个数可以分成两部分，两部分合起来就是这个数。</li>
+    <li>加法是把两部分合起来：3 + 2 = 5。</li>
+    <li>从大数开始，接着往后数。</li>
+    <li>换个位置，和不变：3 + 4 = 4 + 3。</li>
+    <li>凑十的好朋友：1 和 9，2 和 8，3 和 7，4 和 6，5 和 5。</li>
+  </ul>
+  <ul lang="en">
+    <li>A number splits into two parts, and the two parts make the number.</li>
+    <li>Adding puts two parts together: 3 + 2 = 5.</li>
+    <li>Start from the bigger number and count on.</li>
+    <li>Swap the numbers and the total stays the same: 3 + 4 = 4 + 3.</li>
+    <li>Partners that make 10: 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5.</li>
+  </ul>
+  <button class="btn ghost reset-lesson" type="button"><span lang="zh">重新做一遍</span><span lang="en">Start over</span></button>
+</section>
+
+</main>
+<script type="module" src="../assets/core/lesson.js"></script>
+</body>
+</html>

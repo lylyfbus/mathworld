@@ -1,0 +1,6 @@
+{
+  "name": "math-site",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}

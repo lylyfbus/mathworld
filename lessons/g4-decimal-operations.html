@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小数四则运算 · Operations with Decimals</title>
+<link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body class="g4" data-lesson="g4-decimal-operations">
+
+<header class="lesson-head">
+  <div class="crumb"><a href="../index.html"><span lang="zh">← 全部课程</span><span lang="en">← All lessons</span></a></div>
+  <h1><span lang="zh">小数四则运算</span><span lang="en">Operations with Decimals</span></h1>
+  <button class="lang-toggle" type="button"></button>
+  <p class="meta"><span lang="zh">四年级 · 约 30 分钟</span><span lang="en">Grade 4 · about 30 minutes</span></p>
+</header>
+
+<nav class="progress" aria-label="Progress"></nav>
+
+<main>
+
+<section class="goals">
+  <h2><span lang="zh">这节课学什么</span><span lang="en">What we will learn</span></h2>
+  <ul lang="zh">
+    <li>小数加法和减法：小数点对齐</li>
+    <li>小数乘一位整数</li>
+    <li>小数除以一位整数</li>
+    <li>用估算检查答案对不对</li>
+  </ul>
+  <ul lang="en">
+    <li>Adding and subtracting decimals: line up the points</li>
+    <li>Multiplying a decimal by a one-digit whole number</li>
+    <li>Dividing a decimal by a one-digit whole number</li>
+    <li>Estimating to check an answer</li>
+  </ul>
+</section>
+
+<!-- 1 -->
+<section class="kp" id="kp1">
+  <h2><span class="num">1</span><span lang="zh">小数加法</span><span lang="en">Adding Decimals</span></h2>
+  <div class="explain">
+    <p lang="zh">只有相同的数位才能相加：十分之几加十分之几，百分之几加百分之几。</p>
+    <p lang="en">Only the same places can be added: tenths with tenths, hundredths with hundredths.</p>
+    <p class="key" lang="zh">竖式里把<span class="term">小数点对齐</span>，数位就自动对齐了。然后像整数一样从右往左加，满十进一。</p>
+    <p class="key" lang="en">In the written form, <span class="term">line up the decimal points</span> and the places line up by themselves. Then add from right to left like whole numbers, carrying when a place reaches ten.</p>
+    <p lang="zh">位数不一样时，在末尾补 0：1.8 = 1.80。</p>
+    <p lang="en">When the numbers have different lengths, fill the end with 0: 1.8 = 1.80.</p>
+  </div>
+  <div class="visual">
+    <mq-column-calc op="+" a="2.35" b="1.8"></mq-column-calc>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <span class="eq">3.6 + 2.75 =</span>
+      <mq-fill answer="6.35" expr="3.6+2.75" hint-zh="把 3.6 写成 3.60，小数点对齐再加。" hint-en="Write 3.6 as 3.60, line up the points, then add."></mq-fill>
+    </div>
+    <div class="q">
+      <span class="eq">0.48 + 0.7 =</span>
+      <mq-fill answer="1.18" expr="0.48+0.7" hint-zh="十分位上 4 + 7 = 11，要向个位进 1。" hint-en="In the tenths place 4 + 7 = 11, so carry 1 to the ones place."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">最常见的错误是像整数那样"末尾对齐"，把 2.35 + 1.8 算成 2.53。让孩子说出每一步在加什么："5 个百分之一加 0 个百分之一"。用钱来验算很有效：2.35 元加 1.80 元。</p>
+    <p lang="en">The most common mistake is lining up the last digits as with whole numbers, turning 2.35 + 1.8 into 2.53. Have your child say what each step adds: "5 hundredths and 0 hundredths". Checking with money works well: $2.35 plus $1.80.</p>
+  </details>
+</section>
+
+<!-- 2 -->
+<section class="kp" id="kp2">
+  <h2><span class="num">2</span><span lang="zh">小数减法</span><span lang="en">Subtracting Decimals</span></h2>
+  <div class="explain">
+    <p lang="zh">减法也是小数点对齐。被减数位数不够时，一定要先补 0，再减。</p>
+    <p lang="en">Subtraction also lines up the points. If the top number is shorter, fill it with zeros first.</p>
+    <p class="key" lang="zh">5 − 1.25：把 5 写成 5.00。哪一位不够减，就向前一位借 1 当 10。</p>
+    <p class="key" lang="en">5 − 1.25: write 5 as 5.00. When a place is too small, regroup 1 from the next place as 10.</p>
+  </div>
+  <div class="visual">
+    <mq-column-calc op="-" a="5" b="1.25"></mq-column-calc>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <span class="eq">4.2 − 1.65 =</span>
+      <mq-fill answer="2.55" expr="4.2-1.65" hint-zh="把 4.2 写成 4.20。百分位 0 不够减 5，要借位。" hint-en="Write 4.2 as 4.20. In the hundredths place 0 is too small for 5, so regroup."></mq-fill>
+    </div>
+    <div class="q">
+      <span class="eq">10 − 3.4 =</span>
+      <mq-fill answer="6.6" expr="10-3.4" hint-zh="把 10 写成 10.0，再小数点对齐。" hint-en="Write 10 as 10.0, then line up the points."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">难点是"上面没有数字"的情况：4.2 − 1.65 时孩子常把百分位的 5 直接落下来，得 2.65。要养成先补 0 再动笔的习惯。减完用加法验算：差加减数应该等于被减数。</p>
+    <p lang="en">The hard case is when the top number has no digit in a place: in 4.2 − 1.65 children often just bring the 5 down and get 2.65. Build the habit of filling in zeros before starting. Check by adding: the answer plus the number taken away should give the starting number.</p>
+  </details>
+</section>
+
+<!-- 3 -->
+<section class="kp" id="kp3">
+  <h2><span class="num">3</span><span lang="zh">小数乘一位整数</span><span lang="en">Multiplying by a One-Digit Number</span></h2>
+  <div class="explain">
+    <p lang="zh">0.7 × 3 是 3 个 0.7。0.7 是 7 个十分之一，3 个就是 21 个十分之一，也就是 2.1。</p>
+    <p lang="en">0.7 × 3 means 3 lots of 0.7. 0.7 is 7 tenths, so 3 lots are 21 tenths, which is 2.1.</p>
+    <p class="key" lang="zh">先当成整数乘，再看因数里有几位小数，积里就点出几位小数。</p>
+    <p class="key" lang="en">Multiply as whole numbers first. Then give the product as many decimal places as the decimal has.</p>
+  </div>
+  <div class="visual">
+    <mq-column-calc op="*" a="2.46" b="4"></mq-column-calc>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <span class="eq">0.6 × 4 =</span>
+      <mq-fill answer="2.4" expr="0.6*4" hint-zh="6 个十分之一乘 4，是 24 个十分之一。" hint-en="6 tenths times 4 is 24 tenths."></mq-fill>
+    </div>
+    <div class="q">
+      <span class="eq">1.25 × 3 =</span>
+      <mq-fill answer="3.75" expr="1.25*3" hint-zh="先算 125 × 3 = 375，再点出两位小数。" hint-en="First 125 × 3 = 375, then mark off two decimal places."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">先让孩子用"几个十分之一"说清楚为什么 0.7 × 3 = 2.1，再教"数小数位数"的方法，否则只是在背规则。注意乘法竖式是末尾对齐，不是小数点对齐，这和加减法不同，孩子容易混。</p>
+    <p lang="en">First let your child explain why 0.7 × 3 = 2.1 in terms of "so many tenths", and only then teach counting decimal places; otherwise it is just a rule to memorise. Note that the written form for multiplying lines up the last digits, not the points. This differs from adding and subtracting and is easy to mix up.</p>
+  </details>
+</section>
+
+<!-- 4 -->
+<section class="kp" id="kp4">
+  <h2><span class="num">4</span><span lang="zh">小数除以一位整数</span><span lang="en">Dividing by a One-Digit Number</span></h2>
+  <div class="explain">
+    <p lang="zh">1.2 ÷ 4：1.2 是 12 个十分之一，平均分成 4 份，每份是 3 个十分之一，也就是 0.3。</p>
+    <p lang="en">1.2 ÷ 4: 1.2 is 12 tenths. Shared into 4 equal groups, each gets 3 tenths, which is 0.3.</p>
+    <p class="key" lang="zh">像整数除法一样从最高位除起。商的小数点和被除数的小数点对齐。</p>
+    <p class="key" lang="en">Divide from the biggest place as with whole numbers. The point in the answer goes right above the point in the number being divided.</p>
+    <p lang="zh">除到最后还有余数，就在后面添 0 继续除。下面的小红字是留给下一位的余数。</p>
+    <p lang="en">If something is left over at the end, write a 0 after the number and keep dividing. The small red digits below are remainders passed to the next place.</p>
+  </div>
+  <div class="visual">
+    <mq-column-calc op="/" a="7.5" b="6"></mq-column-calc>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <span class="eq">4.8 ÷ 6 =</span>
+      <mq-fill answer="0.8" expr="4.8/6" hint-zh="个位上 4 不够除以 6，商 0。再看 48 个十分之一除以 6。" hint-en="In the ones place 4 is too small to divide by 6, so write 0. Then divide 48 tenths by 6."></mq-fill>
+    </div>
+    <div class="q">
+      <span class="eq">9 ÷ 4 =</span>
+      <mq-fill answer="2.25" expr="9/4" hint-zh="9 ÷ 4 = 2 余 1。点上小数点，添 0 继续除：10 ÷ 4…" hint-en="9 ÷ 4 = 2 remainder 1. Put in the point, add a 0 and keep going: 10 ÷ 4…"></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">两个容易错的地方：整数部分不够除时忘记商 0（4.8 ÷ 6 写成 .8 或 8）；有余数时不知道可以添 0 继续除。这里的演示用的是简写的除法（把余数小小地写在下一位前面）；如果学校要求写完整的长除法，每一步的道理是一样的。</p>
+    <p lang="en">Two places to slip: forgetting the 0 when the whole-number part is too small to divide (writing 4.8 ÷ 6 as .8 or 8), and not knowing that a 0 can be added to keep dividing when there is a remainder. The demo uses short division (the remainder written small before the next digit); if school asks for full long division, each step means the same thing.</p>
+  </details>
+</section>
+
+<!-- 5 -->
+<section class="kp" id="kp5">
+  <h2><span class="num">5</span><span lang="zh">用估算检查</span><span lang="en">Estimate to Check</span></h2>
+  <div class="explain">
+    <p lang="zh">小数点点错一位，答案就差了 10 倍。算完以后花几秒钟估一估，能抓住这种错误。</p>
+    <p lang="en">A decimal point one place off makes the answer 10 times too big or too small. A few seconds of estimating catches this.</p>
+    <p class="key" lang="zh">把小数看成离它最近的整数，口算出大概的结果，再和答案比。</p>
+    <p class="key" lang="en">Round each decimal to the nearest whole number, work out a rough answer in your head, and compare.</p>
+    <p lang="zh">4.9 × 3：4.9 接近 5，5 × 3 = 15。所以答案应该在 15 附近：14.7 合理，1.47 或 147 一定错了。</p>
+    <p lang="en">4.9 × 3: 4.9 is close to 5, and 5 × 3 = 15. So the answer should be near 15: 14.7 is sensible, while 1.47 or 147 must be wrong.</p>
+  </div>
+  <div class="visual">
+    <mq-number-line min="4" max="5" step="0.1" point="4.9"></mq-number-line>
+    <p class="try" lang="zh">4.9 离 5 只差一小步，所以估算时把它当成 5。</p>
+    <p class="try" lang="en">4.9 is one small step from 5, so we treat it as 5 when estimating.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">不用笔算，估一估：6.2 × 4 的答案是哪一个？</p>
+      <p lang="en">Without written working, estimate: which is 6.2 × 4?</p>
+      <mq-choice hint-zh="6.2 接近 6，6 × 4 = 24。哪个答案在 24 附近？" hint-en="6.2 is close to 6, and 6 × 4 = 24. Which answer is near 24?">
+        <button>2.48</button>
+        <button data-correct>24.8</button>
+        <button>248</button>
+      </mq-choice>
+    </div>
+    <div class="q">
+      <p lang="zh">19.8 − 4.95 大约是多少？</p>
+      <p lang="en">About how much is 19.8 − 4.95?</p>
+      <mq-choice hint-zh="19.8 接近 20，4.95 接近 5。" hint-en="19.8 is close to 20 and 4.95 is close to 5.">
+        <button>5</button>
+        <button data-correct>15</button>
+        <button>25</button>
+      </mq-choice>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">估算不是多余的步骤，而是"这个答案像话吗"的习惯。可以让孩子每做完一道题说一句："大约是多少？我的答案在附近吗？"以后用计算器、做应用题，这个习惯都用得上。</p>
+    <p lang="en">Estimating is not an extra chore; it is the habit of asking "does this answer make sense?" After each problem, have your child say: "About how much should it be? Is my answer near that?" The habit pays off later with calculators and word problems.</p>
+  </details>
+</section>
+
+<!-- advanced -->
+<section class="kp advanced" id="adv">
+  <h2><span class="num">★</span><span lang="zh">拔高：乘除 10、100，和小数乘小数</span><span lang="en">Challenge: ×10, ×100, and Decimal × Decimal</span><span class="tag"><span lang="zh">选做</span><span lang="en">Optional</span></span></h2>
+  <div class="explain">
+    <p class="key" lang="zh">乘 10，每个数字都向左移一位，变成原来的 10 倍；除以 10，每个数字都向右移一位。看起来像是小数点在移动，其实是数字在移动。</p>
+    <p class="key" lang="en">Multiplying by 10 moves every digit one place to the left, making it 10 times as much. Dividing by 10 moves every digit one place to the right. It looks as if the point moves, but really the digits do.</p>
+    <p lang="zh">乘 100 就是连乘两次 10：移两位。</p>
+    <p lang="en">Multiplying by 100 is multiplying by 10 twice: two places.</p>
+  </div>
+  <div class="visual">
+    <mq-place-value value="3.46" ints="3" places="3" shiftable></mq-place-value>
+    <p class="try" lang="zh">按 × 10 和 ÷ 10，看数字怎么在数位表里移动。</p>
+    <p class="try" lang="en">Press × 10 and ÷ 10 and watch the digits slide across the chart.</p>
+  </div>
+  <div class="explain">
+    <p lang="zh">小数乘小数可以看成面积。0.3 × 0.4：蓝色占 3 列，黄色占 4 行，重叠的绿色有 12 小格，是 <span class="frac"><span>12</span><span>100</span></span>。</p>
+    <p lang="en">A decimal times a decimal can be seen as an area. 0.3 × 0.4: blue covers 3 columns, yellow covers 4 rows, and the green overlap has 12 small squares, which is <span class="frac"><span>12</span><span>100</span></span>.</p>
+  </div>
+  <div class="visual">
+    <mq-hundred-grid mode="area" a="3" b="4"></mq-hundred-grid>
+    <p class="try" lang="zh">改变列数和行数。积比两个因数都小，为什么？</p>
+    <p class="try" lang="en">Change the columns and rows. The product is smaller than both numbers. Why?</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <span class="eq">3.46 × 100 =</span>
+      <mq-fill answer="346" expr="3.46*100" hint-zh="在数位表里按两次 × 10。" hint-en="Press × 10 twice in the chart."></mq-fill>
+    </div>
+    <div class="q">
+      <span class="eq">0.2 × 0.6 =</span>
+      <mq-fill answer="0.12" expr="0.2*0.6" hint-zh="在方格图里调成 2 列、6 行，数一数绿色的小格。" hint-en="Set the grid to 2 columns and 6 rows and count the green squares."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">"小数点向右移"是方便的说法，但真正发生的是每个数字的位值变成了 10 倍，数位表能让孩子看见这一点。小数乘小数是五年级的内容，这里只用面积图建立直觉：乘一个比 1 小的数，结果会变小。</p>
+    <p lang="en">"Move the point to the right" is a handy shortcut, but what really happens is that each digit becomes worth 10 times as much, and the chart makes that visible. Decimal times decimal belongs to Grade 5; here the area picture only builds the feeling that multiplying by a number less than 1 makes things smaller.</p>
+  </details>
+</section>
+
+<!-- capstone -->
+<section class="kp capstone" id="cap">
+  <h2><span class="num">🏁</span><span lang="zh">综合练习</span><span lang="en">Putting It Together</span></h2>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">一本练习本 2.35 元，一支笔 1.8 元。买 3 本练习本和 1 支笔，一共要多少元？</p>
+      <p lang="en">A notebook costs $2.35 and a pen costs $1.80. How much do 3 notebooks and 1 pen cost in all?</p>
+      <mq-fill answer="8.85" expr="2.35*3+1.8" hint-zh="先算 3 本练习本：2.35 × 3。再加上笔的 1.8 元。先估一估：大约 2 × 3 + 2 = 8 元。" hint-en="First 3 notebooks: 2.35 × 3. Then add $1.80 for the pen. Estimate first: about 2 × 3 + 2 = 8 dollars."></mq-fill>
+      <span lang="zh">元</span><span lang="en">dollars</span>
+    </div>
+    <div class="q">
+      <p lang="zh">一条丝带长 7.5 米。剪掉 1.5 米以后，把剩下的平均分成 4 段。每段长多少米？</p>
+      <p lang="en">A ribbon is 7.5 metres long. After 1.5 metres are cut off, the rest is cut into 4 equal pieces. How long is each piece?</p>
+      <mq-fill answer="1.5" expr="(7.5-1.5)/4" hint-zh="先算剩下多少：7.5 − 1.5。再把结果除以 4。" hint-en="First find what is left: 7.5 − 1.5. Then divide that by 4."></mq-fill>
+      <span lang="zh">米</span><span lang="en">metres</span>
+    </div>
+  </div>
+</section>
+
+<section class="summary">
+  <h2><span lang="zh">小结</span><span lang="en">Summary</span></h2>
+  <ul lang="zh">
+    <li>加减法：小数点对齐，位数不够补 0，再像整数一样算。</li>
+    <li>乘一位整数：先当整数乘，因数有几位小数，积就有几位小数。</li>
+    <li>除以一位整数：商的小数点和被除数的小数点对齐；不够除商 0；有余数添 0 继续除。</li>
+    <li>算完估一估：答案的大小像话吗？</li>
+    <li>乘 10 数字向左移一位，除以 10 向右移一位。</li>
+  </ul>
+  <ul lang="en">
+    <li>Adding and subtracting: line up the points, fill gaps with 0, then work as with whole numbers.</li>
+    <li>Multiplying by one digit: multiply as whole numbers, then keep the same number of decimal places.</li>
+    <li>Dividing by one digit: point above point; write 0 when a place is too small; add a 0 to keep dividing.</li>
+    <li>Estimate afterwards: is the size of the answer sensible?</li>
+    <li>×10 moves digits one place left; ÷10 moves them one place right.</li>
+  </ul>
+  <button class="btn ghost reset-lesson" type="button"><span lang="zh">重新做一遍</span><span lang="en">Start over</span></button>
+</section>
+
+</main>
+<script type="module" src="../assets/core/lesson.js"></script>
+</body>
+</html>

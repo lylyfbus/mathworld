@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小数 · Decimals</title>
+<link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body class="g4" data-lesson="g4-decimals">
+
+<header class="lesson-head">
+  <div class="crumb"><a href="../index.html"><span lang="zh">← 全部课程</span><span lang="en">← All lessons</span></a></div>
+  <h1><span lang="zh">小数</span><span lang="en">Decimals</span></h1>
+  <button class="lang-toggle" type="button"></button>
+  <p class="meta"><span lang="zh">四年级 · 约 30 分钟</span><span lang="en">Grade 4 · about 30 minutes</span></p>
+</header>
+
+<nav class="progress" aria-label="Progress"></nav>
+
+<main>
+
+<section class="goals">
+  <h2><span lang="zh">这节课学什么</span><span lang="en">What we will learn</span></h2>
+  <ul lang="zh">
+    <li>十分位和百分位：把 1 分成 10 份、100 份</li>
+    <li>用数位表读出每个数字的意义</li>
+    <li>小数和分数互相转换</li>
+    <li>比较小数的大小</li>
+    <li>把小数四舍五入</li>
+  </ul>
+  <ul lang="en">
+    <li>Tenths and hundredths: 1 cut into 10 or 100 equal parts</li>
+    <li>Read the value of each digit with a place-value chart</li>
+    <li>Change between decimals and fractions</li>
+    <li>Compare decimals</li>
+    <li>Round decimals</li>
+  </ul>
+</section>
+
+<!-- 1 -->
+<section class="kp" id="kp1">
+  <h2><span class="num">1</span><span lang="zh">十分位</span><span lang="en">Tenths</span></h2>
+  <div class="explain">
+    <p lang="zh">把 1 个正方形平均分成 10 条，每一条是 <span class="frac"><span>1</span><span>10</span></span>。</p>
+    <p lang="en">Cut 1 square into 10 equal strips. Each strip is <span class="frac"><span>1</span><span>10</span></span>.</p>
+    <p class="key" lang="zh"><span class="frac"><span>1</span><span>10</span></span> 写成<span class="term">小数</span>是 0.1，读作"零点一"。3 条就是 <span class="frac"><span>3</span><span>10</span></span> = 0.3。</p>
+    <p class="key" lang="en"><span class="frac"><span>1</span><span>10</span></span> written as a <span class="term">decimal</span> is 0.1, read "zero point one". 3 strips are <span class="frac"><span>3</span><span>10</span></span> = 0.3.</p>
+    <p lang="zh">中间的点叫<span class="term">小数点</span>。小数点右边第一位叫<span class="term">十分位</span>。</p>
+    <p lang="en">The dot is the <span class="term">decimal point</span>. The first place to its right is the <span class="term">tenths</span> place.</p>
+  </div>
+  <div class="visual">
+    <mq-hundred-grid mode="tenths" value="0.3"></mq-hundred-grid>
+    <p class="try" lang="zh">点一点，涂上不同的条数。10 条全涂满是多少？</p>
+    <p class="try" lang="en">Tap to shade different numbers of strips. What do all 10 strips make?</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <span class="eq"><span class="frac"><span>7</span><span>10</span></span> =</span>
+      <mq-fill answer="0.7" expr="7/10" hint-zh="7 个十分之一。先写 0 和小数点，再在十分位上写 7。" hint-en="7 tenths. Write 0 and the point, then 7 in the tenths place."></mq-fill>
+    </div>
+    <div class="q">
+      <p lang="zh">在下面的图上涂出 0.4，再按"检查"。</p>
+      <p lang="en">Shade 0.4 on the square below, then press Check.</p>
+      <mq-hundred-grid id="grid1" mode="tenths" nocaption></mq-hundred-grid>
+      <mq-task for="grid1" answer="0.4" hint-zh="0.4 是 4 个十分之一，也就是 4 条。" hint-en="0.4 is 4 tenths, so 4 strips."></mq-task>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">小数就是分母为 10、100…的分数换了一种写法，所以一定要从图和分数引入，不要直接教"点后面第一位"。可以拿尺子看：1 厘米分成 10 毫米，3 毫米就是 0.3 厘米。常见问题：把 0.3 读成"零点三十"或认为它和 3 差不多大。</p>
+    <p lang="en">A decimal is just another way to write a fraction with denominator 10, 100 and so on, so begin with pictures and fractions, not with "the first digit after the dot". A ruler helps: 1 cm is 10 mm, so 3 mm is 0.3 cm. A common mistake is to think 0.3 is about as big as 3.</p>
+  </details>
+</section>
+
+<!-- 2 -->
+<section class="kp" id="kp2">
+  <h2><span class="num">2</span><span lang="zh">百分位</span><span lang="en">Hundredths</span></h2>
+  <div class="explain">
+    <p lang="zh">把每一条再分成 10 小格，整个正方形就有 100 小格。每一小格是 <span class="frac"><span>1</span><span>100</span></span> = 0.01。</p>
+    <p lang="en">Cut each strip into 10 small squares and the whole square has 100 of them. Each small square is <span class="frac"><span>1</span><span>100</span></span> = 0.01.</p>
+    <p class="key" lang="zh">37 小格是 <span class="frac"><span>37</span><span>100</span></span> = 0.37：3 整条（3 个十分之一）加 7 小格（7 个百分之一）。</p>
+    <p class="key" lang="en">37 small squares are <span class="frac"><span>37</span><span>100</span></span> = 0.37: 3 full strips (3 tenths) and 7 small squares (7 hundredths).</p>
+    <p lang="zh">小数点右边第二位叫<span class="term">百分位</span>。3 条正好是 30 小格，所以 0.3 = 0.30。</p>
+    <p lang="en">The second place after the point is the <span class="term">hundredths</span> place. 3 strips are exactly 30 small squares, so 0.3 = 0.30.</p>
+  </div>
+  <div class="visual">
+    <mq-hundred-grid mode="hundredths" value="0.37"></mq-hundred-grid>
+    <p class="try" lang="zh">点任意一格，就涂到那一格为止。用 + 和 − 一格一格调整。</p>
+    <p class="try" lang="en">Tap any small square to shade up to it. Use + and − to change one square at a time.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">在下面的图上涂出 0.25，再按"检查"。</p>
+      <p lang="en">Shade 0.25 on the square below, then press Check.</p>
+      <mq-hundred-grid id="grid2" mode="hundredths" nocaption></mq-hundred-grid>
+      <mq-task for="grid2" answer="0.25" hint-zh="0.25 是 2 整条再加 5 小格。" hint-en="0.25 is 2 full strips and 5 more small squares."></mq-task>
+    </div>
+    <div class="q">
+      <span class="eq"><span class="frac"><span>9</span><span>100</span></span> =</span>
+      <mq-fill answer="0.09" expr="9/100" hint-zh="只有 9 小格，连一整条都不到，所以十分位上是 0。" hint-en="Only 9 small squares, not even one full strip, so the tenths digit is 0."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">最常见的错误是把 9/100 写成 0.9。让孩子在图上涂一涂：9 小格和 9 整条差别很大。另一个要点是 0.3 = 0.30：末尾添 0，大小不变，这在下一课的加减法里马上要用。用钱也很直观：1 元 = 100 分，0.37 元就是 37 分。</p>
+    <p lang="en">The most common mistake is writing 9/100 as 0.9. Let your child shade it: 9 small squares and 9 full strips are very different. The other key idea is 0.3 = 0.30: a zero at the end does not change the size, which the next lesson on adding and subtracting needs right away. Money helps: 1 dollar is 100 cents, so $0.37 is 37 cents.</p>
+  </details>
+</section>
+
+<!-- 3 -->
+<section class="kp" id="kp3">
+  <h2><span class="num">3</span><span lang="zh">数位表</span><span lang="en">The Place-Value Chart</span></h2>
+  <div class="explain">
+    <p lang="zh">每个数字表示多少，要看它站在哪一位上。每往右一位，就缩小到原来的 <span class="frac"><span>1</span><span>10</span></span>。</p>
+    <p lang="en">What a digit is worth depends on where it stands. Each step to the right is <span class="frac"><span>1</span><span>10</span></span> as much.</p>
+    <p class="key" lang="zh">23.45 里：2 在十位，表示 20；3 在个位，表示 3；4 在十分位，表示 0.4；5 在百分位，表示 0.05。</p>
+    <p class="key" lang="en">In 23.45: the 2 is in the tens place and means 20; the 3 means 3; the 4 is in the tenths place and means 0.4; the 5 is in the hundredths place and means 0.05.</p>
+    <p lang="zh">读作"二十三点四五"：小数点后面的数字一个一个地读。</p>
+    <p lang="en">We read it "twenty-three point four five": after the point, say the digits one at a time.</p>
+  </div>
+  <div class="visual">
+    <mq-place-value value="23.45" ints="2" places="2" editable expand></mq-place-value>
+    <p class="try" lang="zh">按 ▲ ▼ 改变数字，看看下面的式子怎么变。</p>
+    <p class="try" lang="en">Press ▲ ▼ to change a digit and watch the sum below.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">23.45 里的 4 表示多少？</p>
+      <p lang="en">What is the 4 in 23.45 worth?</p>
+      <mq-choice hint-zh="4 站在小数点右边第一位，是十分位。" hint-en="The 4 stands in the first place after the point, the tenths place.">
+        <button>4</button>
+        <button data-correct>0.4</button>
+        <button>0.04</button>
+      </mq-choice>
+    </div>
+    <div class="q">
+      <p lang="zh">一个数由 6 个一、0 个十分之一和 8 个百分之一组成。这个数是</p>
+      <p lang="en">A number is made of 6 ones, 0 tenths and 8 hundredths. The number is</p>
+      <mq-fill answer="6.08" expr="6+0.08" hint-zh="十分位上一个也没有，要写 0 占位。" hint-en="There are no tenths, so a 0 must hold that place."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">强调整数部分和小数部分是同一套规则：相邻两位之间永远是 10 倍的关系，小数点只是标出个位在哪里。常见问题：漏掉占位的 0，把 6.08 写成 6.8；或者把 23.45 读成"二十三点四十五"。</p>
+    <p lang="en">Stress that whole-number places and decimal places follow one rule: neighbouring places always differ by a factor of 10, and the point only marks where the ones place is. Common mistakes: dropping the placeholder 0 and writing 6.08 as 6.8, or reading 23.45 as "twenty-three point forty-five".</p>
+  </details>
+</section>
+
+<!-- 4 -->
+<section class="kp" id="kp4">
+  <h2><span class="num">4</span><span lang="zh">小数和分数互相转换</span><span lang="en">Decimals and Fractions</span></h2>
+  <div class="explain">
+    <p class="key" lang="zh">一位小数是十分之几，两位小数是百分之几。</p>
+    <p class="key" lang="en">One decimal place means tenths. Two decimal places mean hundredths.</p>
+    <p>
+      <span class="eq">0.7 = <span class="frac"><span>7</span><span>10</span></span></span>
+      <span class="eq">0.23 = <span class="frac"><span>23</span><span>100</span></span></span>
+      <span class="eq">2<span class="frac"><span>7</span><span>10</span></span> = 2.7</span>
+    </p>
+    <p lang="zh">带分数的整数部分，就写在小数点左边。</p>
+    <p lang="en">The whole-number part of a mixed number goes to the left of the point.</p>
+  </div>
+  <div class="visual">
+    <mq-hundred-grid mode="hundredths" value="0.23"></mq-hundred-grid>
+    <p class="try" lang="zh">随便涂一些格子，图下面同时写出了分数和小数。</p>
+    <p class="try" lang="en">Shade any amount. The line below shows it as a fraction and as a decimal.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">把 0.9 写成分数。用斜线输入，比如 3/10。</p>
+      <p lang="en">Write 0.9 as a fraction. Type it with a slash, like 3/10.</p>
+      <span class="eq">0.9 =</span>
+      <mq-fill answer="9/10" hint-zh="0.9 是一位小数，所以是十分之几，分母是 10。" hint-en="0.9 has one decimal place, so it is some tenths. The denominator is 10."></mq-fill>
+    </div>
+    <div class="q">
+      <span class="eq">3<span class="frac"><span>41</span><span>100</span></span> =</span>
+      <mq-fill answer="3.41" expr="3+41/100" hint-zh="整数 3 写在小数点左边，41 个百分之一写在右边。" hint-en="The whole number 3 goes left of the point and the 41 hundredths go to the right."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">这一步只要求分母是 10 和 100，不要求约分（0.5 = 5/10 就算对，是否化成 1/2 可以顺带提一句）。让孩子两个方向都练：看到小数说分数，看到分数说小数。</p>
+    <p lang="en">Only denominators 10 and 100 are needed here, and simplifying is not required (0.5 = 5/10 is fine; you may mention that it is also 1/2). Practise both ways: see a decimal and say the fraction, see a fraction and say the decimal.</p>
+  </details>
+</section>
+
+<!-- 5 -->
+<section class="kp" id="kp5">
+  <h2><span class="num">5</span><span lang="zh">比较大小</span><span lang="en">Comparing Decimals</span></h2>
+  <div class="explain">
+    <p lang="zh">0.5 和 0.45 哪个大？不能看数字的个数。</p>
+    <p lang="en">Which is bigger, 0.5 or 0.45? The number of digits does not decide it.</p>
+    <p class="key" lang="zh">从最高位开始，一位一位比。个位都是 0；十分位上 5 比 4 大，所以 0.5 &gt; 0.45，后面不用再看。</p>
+    <p class="key" lang="en">Start from the biggest place and compare place by place. The ones are both 0; in the tenths place 5 is more than 4, so 0.5 &gt; 0.45 and we can stop.</p>
+    <p lang="zh">也可以把位数补成一样多：0.5 = 0.50，50 个百分之一比 45 个百分之一多。</p>
+    <p lang="en">We can also give them the same number of places: 0.5 = 0.50, and 50 hundredths are more than 45 hundredths.</p>
+  </div>
+  <div class="visual">
+    <div class="pair">
+      <mq-hundred-grid mode="hundredths" value="0.5" readonly></mq-hundred-grid>
+      <mq-hundred-grid mode="hundredths" value="0.45" readonly></mq-hundred-grid>
+    </div>
+    <p class="try" lang="zh">左边是 0.5，右边是 0.45。哪一个涂得多？</p>
+    <p class="try" lang="en">Left is 0.5 and right is 0.45. Which has more shaded?</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">0.6 ○ 0.58，○ 里填什么？</p>
+      <p lang="en">0.6 ○ 0.58. Which sign goes in the ○?</p>
+      <mq-choice hint-zh="先比十分位：6 和 5 哪个大？" hint-en="Compare the tenths first: which is more, 6 or 5?">
+        <button data-correct>&gt;</button>
+        <button>&lt;</button>
+        <button>=</button>
+      </mq-choice>
+    </div>
+    <div class="q">
+      <p lang="zh">0.3、0.27、0.32 中，最小的是哪一个？</p>
+      <p lang="en">Which is the smallest: 0.3, 0.27 or 0.32?</p>
+      <mq-choice hint-zh="把 0.3 看成 0.30，再比十分位，然后比百分位。" hint-en="Think of 0.3 as 0.30. Compare the tenths, then the hundredths.">
+        <button>0.3</button>
+        <button data-correct>0.27</button>
+        <button>0.32</button>
+      </mq-choice>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">孩子最顽固的错误是"数字越多越大"（来自整数的经验），认为 0.45 比 0.5 大。对策：先补 0 把位数对齐再比，或者换成钱：0.5 元是 5 角，0.45 元是 4 角 5 分。</p>
+    <p lang="en">The most stubborn mistake is "more digits means bigger" (true for whole numbers), so 0.45 looks bigger than 0.5. The cure: add zeros so both have the same places, or use money: $0.50 against $0.45.</p>
+  </details>
+</section>
+
+<!-- 6 -->
+<section class="kp" id="kp6">
+  <h2><span class="num">6</span><span lang="zh">四舍五入</span><span lang="en">Rounding</span></h2>
+  <div class="explain">
+    <p lang="zh"><span class="term">四舍五入</span>就是找离它最近的数。2.7 在 2 和 3 之间，离 3 更近，所以 2.7 ≈ 3。</p>
+    <p lang="en"><span class="term">Rounding</span> means finding the nearest number. 2.7 lies between 2 and 3 and is nearer to 3, so 2.7 ≈ 3.</p>
+    <p class="key" lang="zh">看要保留的那一位的下一位：是 0–4 就舍去，是 5–9 就向前进 1。</p>
+    <p class="key" lang="en">Look at the digit just after the place you keep: 0–4 round down, 5–9 round up.</p>
+    <p lang="zh">保留一位小数时看百分位：2.47 的百分位是 7，进 1，所以 2.47 ≈ 2.5。</p>
+    <p lang="en">To round to 1 decimal place, look at the hundredths: in 2.47 it is 7, so round up: 2.47 ≈ 2.5.</p>
+  </div>
+  <div class="visual">
+    <mq-number-line min="2" max="3" step="0.1" point="2.7"></mq-number-line>
+    <mq-number-line min="2.4" max="2.5" step="0.01" point="2.47"></mq-number-line>
+    <p class="try" lang="zh">上面：2.7 离 2 近还是离 3 近？下面：2.47 离 2.4 近还是离 2.5 近？</p>
+    <p class="try" lang="en">Top: is 2.7 nearer to 2 or to 3? Bottom: is 2.47 nearer to 2.4 or to 2.5?</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">把 6.3 四舍五入到整数。</p>
+      <p lang="en">Round 6.3 to the nearest whole number.</p>
+      <span class="eq">6.3 ≈</span>
+      <mq-fill answer="6" hint-zh="看十分位：3 比 5 小，舍去。" hint-en="Look at the tenths digit: 3 is less than 5, so round down."></mq-fill>
+    </div>
+    <div class="q">
+      <p lang="zh">把 3.86 保留一位小数。</p>
+      <p lang="en">Round 3.86 to 1 decimal place.</p>
+      <span class="eq">3.86 ≈</span>
+      <mq-fill answer="3.9" hint-zh="看百分位：6 不小于 5，十分位的 8 要进 1。" hint-en="Look at the hundredths digit: 6 is 5 or more, so the 8 in the tenths place goes up by 1."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">先在数线上找"离谁近"，再总结口诀，孩子才知道口诀是什么意思。正好在中间（比如 2.5 到整数）时规定向上进。常见问题：只看最后一位而不是"保留位的下一位"，或者进位后忘了把后面的数字去掉。</p>
+    <p lang="en">Find "which is nearer" on the number line first, then state the rule, so the rule has a meaning. A number exactly halfway (like 2.5 to a whole number) rounds up by convention. Common mistakes: looking at the last digit instead of the digit right after the kept place, or forgetting to drop the digits after rounding.</p>
+  </details>
+</section>
+
+<!-- advanced -->
+<section class="kp advanced" id="adv">
+  <h2><span class="num">★</span><span lang="zh">拔高：千分位，和"中间还有数"</span><span lang="en">Challenge: Thousandths, and the Numbers in Between</span><span class="tag"><span lang="zh">选做</span><span lang="en">Optional</span></span></h2>
+  <div class="explain">
+    <p lang="zh">把百分之一再分成 10 份，每份是 <span class="frac"><span>1</span><span>1000</span></span> = 0.001，这一位叫<span class="term">千分位</span>。这样可以一直分下去。</p>
+    <p lang="en">Cut a hundredth into 10 parts and each is <span class="frac"><span>1</span><span>1000</span></span> = 0.001. This is the <span class="term">thousandths</span> place. We can keep cutting forever.</p>
+    <p class="key" lang="zh">所以任意两个小数之间，总能再找到别的小数。0.3 和 0.4 之间有 0.31、0.32…；0.31 和 0.32 之间又有 0.311、0.312…</p>
+    <p class="key" lang="en">So between any two decimals there are always more decimals. Between 0.3 and 0.4 are 0.31, 0.32…; between 0.31 and 0.32 are 0.311, 0.312…</p>
+  </div>
+  <div class="visual">
+    <mq-number-line min="0" max="1" step="0.1" mark zoom></mq-number-line>
+    <p class="try" lang="zh">先点 0.3，再按"放大这一格"，看看 0.3 和 0.4 之间藏着什么。还可以再放大一次。</p>
+    <p class="try" lang="en">Tap 0.3, then press "Zoom in here" to see what hides between 0.3 and 0.4. You can zoom in once more.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">0.3 和 0.4 正中间的数是</p>
+      <p lang="en">The number exactly halfway between 0.3 and 0.4 is</p>
+      <mq-fill answer="0.35" expr="(0.3+0.4)/2" hint-zh="把 0.3 和 0.4 看成 0.30 和 0.40。30 和 40 的正中间是几？" hint-en="Think of them as 0.30 and 0.40. What is halfway between 30 and 40?"></mq-fill>
+    </div>
+    <div class="q">
+      <span class="eq"><span class="frac"><span>125</span><span>1000</span></span> =</span>
+      <mq-fill answer="0.125" expr="125/1000" hint-zh="分母是 1000，所以是三位小数。" hint-en="The denominator is 1000, so there are three decimal places."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">"两个数之间总还有数"是整数没有的性质（5 和 6 之间没有别的整数），值得让孩子惊讶一下。可以玩游戏：你说两个小数，孩子说出它们中间的一个数，然后范围越缩越小。</p>
+    <p lang="en">"There is always another number in between" is something whole numbers do not have (no whole number sits between 5 and 6), and it is worth a moment of wonder. Play a game: you name two decimals, your child names one between them, and the gap keeps shrinking.</p>
+  </details>
+</section>
+
+<!-- capstone -->
+<section class="kp capstone" id="cap">
+  <h2><span class="num">🏁</span><span lang="zh">综合练习</span><span lang="en">Putting It Together</span></h2>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">三个同学跑 50 米：小安用了 9.8 秒，小北用了 9.75 秒，小晨用了 10.1 秒。谁跑得最快？（用的时间最少的人最快。）</p>
+      <p lang="en">Three children run 50 metres: Ann takes 9.8 seconds, Ben takes 9.75 seconds and Cara takes 10.1 seconds. Who is the fastest? (The fastest runner takes the least time.)</p>
+      <mq-choice hint-zh="先比个位，再比十分位。9.8 可以看成 9.80。" hint-en="Compare the ones first, then the tenths. Think of 9.8 as 9.80.">
+        <button><span lang="zh">小安 9.8</span><span lang="en">Ann 9.8</span></button>
+        <button data-correct><span lang="zh">小北 9.75</span><span lang="en">Ben 9.75</span></button>
+        <button><span lang="zh">小晨 10.1</span><span lang="en">Cara 10.1</span></button>
+      </mq-choice>
+    </div>
+    <div class="q">
+      <p lang="zh">一根绳子长 3<span class="frac"><span>47</span><span>100</span></span> 米。先把它写成小数，再保留一位小数，大约是多少米？</p>
+      <p lang="en">A rope is 3<span class="frac"><span>47</span><span>100</span></span> metres long. Write it as a decimal, then round it to 1 decimal place. About how many metres is it?</p>
+      <mq-fill answer="3.5" hint-zh="先写成 3.47，再看百分位上的 7。" hint-en="First write 3.47, then look at the 7 in the hundredths place."></mq-fill>
+      <span lang="zh">米</span><span lang="en">metres</span>
+    </div>
+  </div>
+</section>
+
+<section class="summary">
+  <h2><span lang="zh">小结</span><span lang="en">Summary</span></h2>
+  <ul lang="zh">
+    <li>十分位：1/10 = 0.1。百分位：1/100 = 0.01。</li>
+    <li>每往右一位，缩小到原来的十分之一。没有的数位用 0 占位。</li>
+    <li>一位小数是十分之几，两位小数是百分之几。末尾添 0 大小不变：0.3 = 0.30。</li>
+    <li>比较大小：从最高位开始一位一位比，不看数字的个数。</li>
+    <li>四舍五入：看保留位的下一位，0–4 舍，5–9 入。</li>
+  </ul>
+  <ul lang="en">
+    <li>Tenths: 1/10 = 0.1. Hundredths: 1/100 = 0.01.</li>
+    <li>Each place to the right is one tenth as much. An empty place needs a 0.</li>
+    <li>One decimal place means tenths and two mean hundredths. A zero at the end changes nothing: 0.3 = 0.30.</li>
+    <li>To compare, go place by place from the biggest place. The number of digits does not matter.</li>
+    <li>To round, look at the next digit: 0–4 round down, 5–9 round up.</li>
+  </ul>
+  <button class="btn ghost reset-lesson" type="button"><span lang="zh">重新做一遍</span><span lang="en">Start over</span></button>
+</section>
+
+</main>
+<script type="module" src="../assets/core/lesson.js"></script>
+</body>
+</html>
