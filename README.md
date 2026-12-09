@@ -1,4 +1,4 @@
-# Math World · 数学课
+# Math World · 数学世界
 
 A bilingual (中文 / English) math lesson site. Each lesson has short explanations, hands-on visuals,
 one or two interactive problems per idea, an optional challenge section and a parent tip per section.
