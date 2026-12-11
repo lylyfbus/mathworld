@@ -12,7 +12,10 @@
     <div>
       <h1><span lang="zh">数学世界</span><span lang="en">Math World</span></h1>
     </div>
-    <button class="lang-toggle" type="button"></button>
+    <div class="home-tools">
+      <span class="stars"></span>
+      <button class="lang-toggle" type="button"></button>
+    </div>
   </header>
 
   <section class="grade">
@@ -53,16 +56,32 @@
   import { readProgress } from './assets/core/progress.js';
 
   initLang();
-  for (const card of document.querySelectorAll('.card[data-lesson]')) {
-    const { solved, total } = readProgress(card.dataset.lesson);
-    const el = card.querySelector('.prog');
-    if (!total || solved.length === 0) continue;
-    const all = solved.length >= total;
-    el.classList.toggle('done', all);
-    el.innerHTML = all
-      ? T('✓ 已完成', '✓ Finished')
-      : T(`已做 ${solved.length} / ${total} 题`, `${solved.length} of ${total} problems done`);
+  let stars = 0;
+  const cards = [...document.querySelectorAll('.card[data-lesson]')];
+  for (const grade of document.querySelectorAll('.grade')) {
+    [...grade.querySelectorAll('.card[data-lesson]')].forEach((card, i) => {
+      const { solved, total, done } = readProgress(card.dataset.lesson);
+      const state = done ? 'done' : solved.length > 0 ? 'doing' : 'todo';
+      card.classList.add(state);
+      const badge = document.createElement('span');
+      badge.className = 'lvl';
+      badge.textContent = done ? '⭐' : String(i + 1);
+      card.prepend(badge);
+      const el = card.querySelector('.prog');
+      if (done) {
+        stars += 1;
+        el.innerHTML = T('已通过', 'Cleared');
+      } else if (state === 'doing') {
+        el.innerHTML = T(`进行中 · 已做 ${solved.length} / ${total} 题`, `In progress · ${solved.length} of ${total} problems`);
+      } else {
+        el.innerHTML = T('未开始', 'Not started');
+      }
+    });
   }
+  const tally = document.querySelector('.stars');
+  tally.innerHTML = `<span class="stars-icon">⭐</span> ${stars} / ${cards.length}`;
+  tally.setAttribute('aria-label', `${stars} of ${cards.length} levels cleared`);
+  tally.classList.toggle('all', stars === cards.length);
 </script>
 </body>
 </html>

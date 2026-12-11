@@ -1,14 +1,16 @@
-// Per-lesson progress: which exercises are solved. Stored in localStorage when available.
+// Per-lesson progress: which exercises are solved, and whether the learner marked the
+// lesson as finished. Stored in localStorage when available.
 import { T } from './i18n.js';
+import { celebrate } from './celebrate.js';
 
 const key = (lessonId) => 'mq.progress.' + lessonId;
 
 export function readProgress(lessonId) {
   try {
     const v = JSON.parse(localStorage.getItem(key(lessonId)));
-    if (v && Array.isArray(v.solved)) return { solved: v.solved, total: Number(v.total) || 0 };
+    if (v && Array.isArray(v.solved)) return { solved: v.solved, total: Number(v.total) || 0, done: v.done === true };
   } catch {}
-  return { solved: [], total: 0 };
+  return { solved: [], total: 0, done: false };
 }
 
 function writeProgress(lessonId, state) {
@@ -23,6 +25,9 @@ export function initProgress(lessonId) {
   const nav = document.querySelector('nav.progress');
   const saved = readProgress(lessonId);
   const solved = new Set(saved.solved.filter((i) => i < exercises.length));
+  let finished = saved.done;
+  const save = () =>
+    writeProgress(lessonId, { solved: [...solved].sort((a, b) => a - b), total: exercises.length, done: finished });
 
   for (const i of solved) exercises[i].restore?.();
 
@@ -40,8 +45,42 @@ export function initProgress(lessonId) {
   const done = document.createElement('p');
   done.className = 'all-done';
   done.hidden = true;
-  done.innerHTML = T('🎉 这节课全部完成了！', '🎉 You finished the whole lesson!');
+  done.innerHTML = T('🎉 所有题目都做完了！', '🎉 You solved every problem!');
   document.querySelector('section.summary')?.prepend(done);
+
+  // The learner (or parent) marks the lesson as finished by hand: a level cleared on the home page.
+  const panel = document.createElement('div');
+  panel.className = 'finish';
+  const finishMsg = document.createElement('p');
+  finishMsg.className = 'finish-msg';
+  finishMsg.setAttribute('role', 'status');
+  const finishBtn = document.createElement('button');
+  finishBtn.type = 'button';
+  const homeLink = document.createElement('a');
+  homeLink.className = 'btn finish-home';
+  homeLink.href = '../index.html';
+  homeLink.innerHTML = T('回到关卡地图 →', 'Back to the level map →');
+  panel.append(finishMsg, finishBtn, homeLink);
+  const summary = document.querySelector('section.summary');
+  summary?.insertBefore(panel, summary.querySelector('.reset-lesson'));
+
+  function renderFinish() {
+    panel.classList.toggle('is-done', finished);
+    finishBtn.className = finished ? 'btn ghost finish-btn' : 'btn finish-btn';
+    finishBtn.innerHTML = finished ? T('↩ 取消完成', '↩ Mark as not finished') : T('🏁 我完成了这节课', '🏁 I finished this lesson');
+    finishMsg.innerHTML = finished
+      ? T('🏆 这一关通过了！', '🏆 Level cleared!')
+      : T('学完了就点下面的按钮，点亮这一关。', 'When you are done, press the button to light up this level.');
+    homeLink.hidden = !finished;
+  }
+  finishBtn.addEventListener('click', () => {
+    finished = !finished;
+    save();
+    renderFinish();
+    update();
+    if (finished) celebrate();
+  });
+  renderFinish();
 
   function update() {
     sections.forEach((section, i) => {
@@ -50,14 +89,16 @@ export function initProgress(lessonId) {
       dots[i].classList.toggle('done', complete);
       section.classList.toggle('done', complete);
     });
-    done.hidden = !(exercises.length > 0 && exercises.every((e) => e.solved));
+    const all = exercises.length > 0 && exercises.every((e) => e.solved);
+    done.hidden = !all;
+    finishBtn.classList.toggle('ready', all && !finished);
   }
 
   document.addEventListener('mq-result', (e) => {
     const i = exercises.indexOf(e.target);
     if (i < 0) return;
     solved.add(i);
-    writeProgress(lessonId, { solved: [...solved].sort((a, b) => a - b), total: exercises.length });
+    save();
     update();
   });
 
