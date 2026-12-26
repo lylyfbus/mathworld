@@ -27,5 +27,5 @@ languages are present, and that each lesson follows the section structure.
 - `index.html`: home page
 - `lessons/`: one page per lesson
 - `assets/core/`: answer checking, exact decimal arithmetic, language toggle, progress
-- `assets/widgets/`: ten frame, number bond, number line, hundred grid, place-value chart, written arithmetic
+- `assets/widgets/`: ten frame, number bond, number line, line-up, two ten frames, number cards, hundred grid, place-value chart, written arithmetic
 - `docs/`: design notes and the implementation plan

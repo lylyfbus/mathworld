@@ -183,7 +183,12 @@ class Task extends Exercise {
 
   reveal(quiet) {
     const a = this.getAttribute('answer');
-    if (!quiet) this.say('shown', `图上应该是 ${a}。`, `The picture should show ${a}.`);
+    // Widgets that can draw the answer do so; the others get it in words.
+    const drawn = typeof this.widget?.showAnswer === 'function';
+    if (drawn) this.widget.showAnswer(a);
+    if (quiet) return;
+    if (drawn) this.say('shown', '正确答案已经在图上标出来了。', 'The right answer is now marked in the picture.');
+    else this.say('shown', `图上应该是 ${a}。`, `The picture should show ${a}.`);
   }
 
   lock() {

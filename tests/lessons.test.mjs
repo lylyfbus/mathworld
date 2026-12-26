@@ -45,6 +45,20 @@ for (const file of files) {
     assert.equal(count(html, /\slabel-zh="/g), count(html, /\slabel-en="/g), 'label-zh vs label-en count');
   });
 
+  test(`${file}: every picture task points at a widget on the page`, () => {
+    for (const tag of html.match(/<mq-task\b[^>]*>/g) || []) {
+      const id = attr(tag, 'for');
+      assert.ok(new RegExp(`<mq-[a-z-]+ id="${id}"`).test(html), `no widget with id "${id}"`);
+    }
+  });
+
+  test(`${file}: is listed on the home page`, () => {
+    const home = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+    const id = file.replace('.html', '');
+    assert.ok(home.includes(`href="lessons/${file}" data-lesson="${id}"`));
+    assert.ok(html.includes(`data-lesson="${id}"`));
+  });
+
   test(`${file}: section structure follows the spec`, () => {
     const sections = html.match(/<section class="kp[^"]*"[\s\S]*?<\/section>/g) || [];
     assert.ok(sections.length >= 4, 'expected knowledge-point sections');
