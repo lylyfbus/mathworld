@@ -1,39 +1,9 @@
 // Per-lesson progress: which exercises are solved, and whether the learner marked the
-// lesson as finished. `at` is when it was last worked on. Stored in localStorage when available.
+// lesson as finished. Kept on this device, and in the account when signed in.
 import { T } from './i18n.js';
 import { celebrate } from './celebrate.js';
-
-const key = (lessonId) => 'mq.progress.' + lessonId;
-
-export function readProgress(lessonId) {
-  try {
-    const v = JSON.parse(localStorage.getItem(key(lessonId)));
-    if (v && Array.isArray(v.solved)) return { solved: v.solved, total: Number(v.total) || 0, done: v.done === true, at: Number(v.at) || 0 };
-  } catch {}
-  return { solved: [], total: 0, done: false, at: 0 };
-}
-
-function writeProgress(lessonId, state) {
-  try {
-    localStorage.setItem(key(lessonId), JSON.stringify(state));
-  } catch {}
-}
-
-const COURSE_KEY = 'mq.course';
-
-export function savedCourse() {
-  try {
-    return localStorage.getItem(COURSE_KEY);
-  } catch {
-    return null;
-  }
-}
-
-export function saveCourse(id) {
-  try {
-    localStorage.setItem(COURSE_KEY, id);
-  } catch {}
-}
+import { readProgress, saveProgress } from './store.js';
+import { send } from './account.js';
 
 export function initProgress(lessonId) {
   const exercises = [...document.querySelectorAll('mq-fill, mq-choice, mq-task')];
@@ -41,11 +11,14 @@ export function initProgress(lessonId) {
   const nav = document.querySelector('nav.progress');
   const saved = readProgress(lessonId);
   const solved = new Set(saved.solved.filter((i) => i < exercises.length));
+  const { reset } = saved;
   let finished = saved.done;
   const save = () =>
-    writeProgress(lessonId, { solved: [...solved].sort((a, b) => a - b), total: exercises.length, done: finished, at: Date.now() });
+    send(lessonId, saveProgress(lessonId, { solved: [...solved], total: exercises.length, done: finished, at: Date.now(), reset }));
 
   for (const i of solved) exercises[i].restore?.();
+  // Anything answered while the account was still loading.
+  exercises.forEach((e, i) => e.solved && solved.add(i));
 
   const dots = sections.map((section, i) => {
     const a = document.createElement('a');
@@ -118,11 +91,8 @@ export function initProgress(lessonId) {
     update();
   });
 
-  const reset = document.querySelector('.reset-lesson');
-  reset?.addEventListener('click', () => {
-    try {
-      localStorage.removeItem(key(lessonId));
-    } catch {}
+  document.querySelector('.reset-lesson')?.addEventListener('click', () => {
+    send(lessonId, saveProgress(lessonId, { solved: [], total: exercises.length, done: false, at: Date.now(), reset: reset + 1 }));
     location.hash = '';
     location.reload();
   });

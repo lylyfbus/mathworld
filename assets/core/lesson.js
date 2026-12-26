@@ -1,6 +1,8 @@
 // Entry module for every lesson page.
 import { initLang } from './i18n.js';
-import { initProgress, saveCourse } from './progress.js';
+import { initProgress } from './progress.js';
+import { saveCourse, user } from './store.js';
+import { refresh } from './account.js';
 import { courseOfLesson } from './catalog.js';
 import './exercises.js';
 import '../widgets/ten-frame.js';
@@ -14,6 +16,15 @@ import '../widgets/place-value.js';
 import '../widgets/column-calc.js';
 
 initLang();
+if (user) {
+  const who = document.createElement('span');
+  who.className = 'who';
+  who.textContent = `👤 ${user.nickname}`;
+  document.querySelector('.crumb').append(who);
+  // Fetch what was done on other devices, but never keep a child waiting on a slow network.
+  const ok = await Promise.race([refresh(), new Promise((r) => setTimeout(r, 1500, true))]);
+  if (!ok) location.reload();
+}
 initProgress(document.body.dataset.lesson);
 // "Back to all lessons" then opens the grade this lesson belongs to.
 const course = courseOfLesson(document.body.dataset.lesson);

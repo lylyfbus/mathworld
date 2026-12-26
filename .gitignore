@@ -1,3 +1,5 @@
 .DS_Store
 node_modules/
 .vercel
+.dev-db/
+.env*

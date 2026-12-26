@@ -1,11 +1,14 @@
 // Home page: carry on, pick a grade, and that grade's lessons as a path.
 import { initLang, T } from './i18n.js';
-import { readProgress, savedCourse, saveCourse } from './progress.js';
+import { dropUser, readProgress, savedCourse, saveCourse, user } from './store.js';
+import { call, refresh, sync } from './account.js';
 import { COURSES, courseView, pickCourse } from './catalog.js';
 
 const nextBox = document.querySelector('.next-up');
 const picker = document.querySelector('.grades');
 const map = document.querySelector('.map');
+const account = document.querySelector('.account');
+const invite = document.querySelector('.invite');
 const href = (lesson) => `lessons/${lesson.id}.html`;
 
 let course = pickCourse(savedCourse(), readProgress);
@@ -90,12 +93,52 @@ picker.addEventListener('click', (e) => {
   picker.querySelector(`[data-course="${id}"]`).focus();
 });
 
+function renderAccount() {
+  invite.hidden = Boolean(user);
+  if (!user) {
+    account.innerHTML = `<a class="btn ghost" href="account.html#login">${T('登录', 'Log in')}</a>`;
+    return;
+  }
+  account.innerHTML = `
+    <details class="me">
+      <summary><span class="me-name"></span><span class="me-number">${user.number}</span></summary>
+      <div class="me-menu">
+        <a href="account.html#login">${T('换一个同学', 'Switch student')}</a>
+        <a href="account.html#pin">${T('改密码', 'Change PIN')}</a>
+        <button type="button">${T('退出', 'Log out')}</button>
+        <p class="me-error" role="alert"></p>
+      </div>
+    </details>`;
+  account.querySelector('.me-name').textContent = user.nickname;
+  const menu = account.querySelector('.me');
+  document.addEventListener('click', (e) => menu.contains(e.target) || (menu.open = false));
+  account.querySelector('button').addEventListener('click', async () => {
+    try {
+      // Send anything still waiting first.
+      await sync().catch((e) => { if (e.status !== 401) throw e; });
+      await call('logout', {});
+    } catch {
+      account.querySelector('.me-error').innerHTML = T('网络不通，请稍后再试。', 'No connection. Please try again.');
+      return;
+    }
+    dropUser(user.number);
+    location.reload();
+  });
+}
+
+async function update() {
+  if (!user) return;
+  if (!(await refresh())) return location.reload();
+  course = pickCourse(savedCourse() ?? course.id, readProgress);
+  render();
+}
+
 initLang();
+renderAccount();
 render();
+update();
 new ResizeObserver(drawTrail).observe(map);
 // Coming back with the browser's Back button can restore an old copy of the page.
 addEventListener('pageshow', (e) => {
-  if (!e.persisted) return;
-  course = pickCourse(savedCourse(), readProgress);
-  render();
+  if (e.persisted) location.reload();
 });
