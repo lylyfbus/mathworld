@@ -14,6 +14,9 @@ import '../widgets/number-cards.js';
 import '../widgets/hundred-grid.js';
 import '../widgets/place-value.js';
 import '../widgets/column-calc.js';
+import '../widgets/unit-box.js';
+import '../widgets/fold.js';
+import '../widgets/mirror-grid.js';
 
 initLang();
 if (user) {

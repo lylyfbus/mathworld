@@ -541,3 +541,38 @@ mq-number-cards { display: grid; gap: 10px; justify-items: center; }
 .names b { display: block; font-size: 1.7em; }
 @media (prefers-reduced-motion: reduce) { .nc-card.one { transition: none; } }
 @media (max-width: 480px) { .names { grid-template-columns: repeat(2, 1fr); } }
+
+/* ---------- widgets: grade 4, lessons 3 and 4 ---------- */
+mq-unit-box, mq-fold, mq-mirror-grid { display: grid; gap: 12px; justify-items: center; width: 100%; }
+.ub-table { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; min-height: 56px; width: 100%; }
+.ub-big { display: grid; place-items: center; min-width: 66px; height: 48px; padding: 0 8px; border-radius: 10px; background: var(--accent); color: #fff; font-weight: 800; }
+.ub-box { position: relative; display: grid; place-items: center; width: 150px; height: 48px; border: 2px solid var(--ink); border-radius: 10px; background: #fff; overflow: hidden; }
+.ub-box i { position: absolute; inset: 0 auto 0 0; background: #f9d778; transition: width 0.3s; }
+.ub-box b { position: relative; font-size: 0.95em; }
+.ub-box.full { border-color: #e2a100; box-shadow: 0 0 0 3px #ffe9a8; }
+.ub-box.marked::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, transparent 0 calc(100% / var(--marks) - 1px), rgb(31 42 55 / 0.35) calc(100% / var(--marks) - 1px) calc(100% / var(--marks))); }
+.ub-empty { color: var(--muted); font-weight: 700; }
+.ub-note { width: 100%; max-width: 560px; min-height: 4.4em; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.names.wide { grid-template-columns: repeat(3, 1fr); }
+
+.pair > mq-fold { flex: 1 1 230px; width: auto; align-content: start; }
+mq-fold svg { width: min(100%, 300px); height: auto; }
+.fo-ghost { fill: none; stroke: #b9b2a3; stroke-width: 1.5; stroke-dasharray: 4 4; }
+.fo-still polygon, .fo-moving polygon { stroke-width: 2; stroke-linejoin: round; }
+.fo-still polygon { fill: #8fcbd6; stroke: #1d7a8c; }
+.fo-moving polygon { fill: #8fcbd6; stroke: #1d7a8c; }
+.folded .fo-moving polygon { fill: #f2a65a; fill-opacity: 0.8; stroke: #b4532a; }
+.fo-line { stroke: var(--no); stroke-width: 2.5; stroke-dasharray: 9 6; }
+.fo-found line { stroke: var(--ok); stroke-width: 4; }
+
+.mg-grid { position: relative; display: grid; grid-template-columns: repeat(var(--cols), 1fr); width: min(100%, calc(var(--cols) * 44px)); border: 2px solid var(--ink); background: var(--line); gap: 1px; }
+.mg-grid button { aspect-ratio: 1; min-width: 0; padding: 0; border: 0; border-radius: 0; background: #fff; }
+.mg-grid button:disabled { background: #f6f3ec; }
+.mg-grid button.given, .mg-grid button.given:disabled { background: #1d7a8c; }
+.mg-grid button.on { background: #f2a65a; }
+.mg-grid::after { content: ""; position: absolute; pointer-events: none; border: 0 dashed var(--no); }
+.mg-grid.v::after { left: calc(50% - 2px); top: -10px; bottom: -10px; border-left-width: 4px; }
+.mg-grid.h::after { top: calc(50% - 2px); left: -10px; right: -10px; border-top-width: 4px; }
+@media (max-width: 480px) { .ub-box { width: 130px; } .ub-big { min-width: 58px; } .names.wide { grid-template-columns: repeat(2, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .ub-box i { transition: none; } }
+@media (max-width: 480px) { .pv-head { font-size: 0.55em; letter-spacing: -0.02em; } }

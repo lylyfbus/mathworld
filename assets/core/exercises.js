@@ -97,7 +97,10 @@ class Fill extends Exercise {
     this.input.setAttribute('aria-label', 'answer / 答案');
     this.input.style.width = `${Math.max(2, answer.length) + 1.6}em`;
     this.button = checkButton();
-    this.append(this.input, this.button);
+    // The unit written after the box belongs next to the number, before the Check button.
+    const unit = [];
+    for (let s = this.nextElementSibling; s?.matches('span[lang]'); s = s.nextElementSibling) unit.push(s);
+    this.append(this.input, ...unit, this.button);
     this.makeFeedback();
     this.button.addEventListener('click', () => this.check());
     this.input.addEventListener('keydown', (e) => {

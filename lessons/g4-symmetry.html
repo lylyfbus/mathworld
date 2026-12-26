@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对称 · Symmetry</title>
+<link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body class="g4" data-lesson="g4-symmetry">
+
+<header class="lesson-head">
+  <div class="crumb"><a href="../index.html"><span lang="zh">← 全部课程</span><span lang="en">← All lessons</span></a></div>
+  <h1><span lang="zh">对称</span><span lang="en">Symmetry</span></h1>
+  <button class="lang-toggle" type="button"></button>
+  <p class="meta"><span lang="zh">四年级 · 约 30 分钟</span><span lang="en">Grade 4 · about 30 minutes</span></p>
+</header>
+
+<nav class="progress" aria-label="Progress"></nav>
+
+<main>
+
+<section class="goals">
+  <h2><span lang="zh">这节课学什么</span><span lang="en">What we will learn</span></h2>
+  <ul lang="zh">
+    <li>认出对称图形</li>
+    <li>找出图形的所有对称轴</li>
+    <li>画出对称图形的另一半</li>
+  </ul>
+  <ul lang="en">
+    <li>Recognise symmetric shapes</li>
+    <li>Find every line of symmetry</li>
+    <li>Draw the other half of a symmetric shape</li>
+  </ul>
+</section>
+
+<section class="kp" id="kp1">
+  <h2><span class="num">1</span><span lang="zh">对折后完全重合</span><span lang="en">Folding to Match</span></h2>
+  <div class="explain">
+    <p lang="zh">剪蝴蝶时，把纸对折，只画半只，剪下来打开，就是一只完整的蝴蝶。</p>
+    <p lang="en">To cut out a paper butterfly, fold the paper, draw half a butterfly and cut. Open it and the butterfly is whole.</p>
+    <p class="key" lang="zh">因为两边是叠在一起剪的，所以一模一样。沿一条直线对折后，两边完全重合的图形，叫<span class="term">对称图形</span>。这条折线叫<span class="term">对称轴</span>。</p>
+    <p class="key" lang="en">Both sides were cut together, so they are exactly alike. A shape is <span class="term">symmetric</span> when it folds along a straight line and the two halves match. The fold is the <span class="term">line of symmetry</span>.</p>
+  </div>
+  <div class="visual">
+    <div class="pair"><mq-fold shape="butterfly" lines="90"></mq-fold><mq-fold shape="parallelogram" lines="90,0"></mq-fold></div>
+    <p class="try" lang="zh">分别折一折。哪个能完全重合？</p>
+    <p class="try" lang="en">Fold each one. Which one matches?</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">哪个大写字母是对称图形？</p>
+    <p lang="en">Which capital letter is symmetric?</p>
+      <mq-choice hint-zh="从中间竖着折一下，看看左右两边一样吗。" hint-en="Imagine folding it down the middle. Are the two sides alike?"><button>F</button><button data-correct>A</button><button>G</button></mq-choice>
+    </div>
+    <div class="q">
+      <p lang="zh">马路上有三种箭头。哪个是对称图形？</p>
+    <p lang="en">Here are three arrows from the road. Which one is symmetric?</p>
+      <mq-choice hint-zh="找一条折线，让两边完全重合。" hint-en="Look for a fold that makes both sides match."><button><span aria-label="turn right / 右转">↱</span></button><button><span aria-label="U-turn / 掉头">↩</span></button><button data-correct><span aria-label="straight on / 直行">↑</span></button></mq-choice>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">"两边一样大"不等于对称。平行四边形从中间分开，两半一样大，但折过去对不上。最好真的剪一张纸折一折，比讲道理快得多。</p>
+    <p lang="en">"Two equal halves" is not the same as symmetric. A parallelogram can be cut into two equal halves, but they do not match when folded. Cut one out of paper and fold it. That works faster than explaining.</p>
+  </details>
+</section>
+
+<section class="kp" id="kp2">
+  <h2><span class="num">2</span><span lang="zh">找出所有的对称轴</span><span lang="en">Finding Every Line of Symmetry</span></h2>
+  <div class="explain">
+    <p lang="zh">一张正方形手工纸，你能用几种方法对折，让两边完全重合？</p>
+    <p lang="en">In how many ways can you fold a square sheet of craft paper so that both halves match?</p>
+    <p class="key" lang="zh">有的图形没有对称轴，有的有 1 条，有的不止 1 条。所以找到一条以后，还要换个方向再试。</p>
+    <p class="key" lang="en">Some shapes have no line of symmetry, some have 1 and some have more. After finding one, turn the fold and try again.</p>
+    <p lang="zh">竖着、横着、斜着，都要试一试。</p>
+    <p lang="en">Try upright, level and slanted folds.</p>
+  </div>
+  <div class="visual">
+    <mq-fold shape="square" lines="90,0,45,135"></mq-fold>
+    <p class="try" lang="zh">按"换一条折线"，每条都折一次。找到的对称轴会留在图上。</p>
+    <p class="try" lang="en">Press "Try another line" and fold along each one. The lines that work stay on the picture.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">这是一块三角形警告牌，三条边一样长。每条折线都试一试，把对称轴全部找出来，再按"检查"。</p>
+    <p lang="en">This is a triangular warning sign with three equal sides. Try every fold, find all the lines of symmetry, then press Check.</p>
+      <mq-fold id="fold1" shape="triangle" lines="90,0,30,60,150,120" nocount></mq-fold>
+      <mq-task for="fold1" answer="3" hint-zh="一共有 6 条折线可以试，每条都要折一次。" hint-en="There are 6 folds to try. Fold along every one."></mq-task>
+    </div>
+    <div class="q">
+      <p lang="zh">救护车和医院门口常有大写字母 H。它有几条对称轴？</p>
+    <p lang="en">You see a capital H on hospital signs. How many lines of symmetry does it have?</p>
+      <mq-fill answer="2" hint-zh="左右对折试一试，再上下对折试一试。" hint-en="Try folding left over right, then top over bottom."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">孩子常常找到一条就停。可以问："还有别的折法吗？怎么知道已经找全了？"家里的盘子、窗户、饼干都可以找一找。圆有无数条对称轴，可以让孩子猜一猜为什么。</p>
+    <p lang="en">Children often stop after finding one. Ask, "Is there another fold? How do you know you have them all?" Hunt for lines on plates, windows and biscuits. A circle has endlessly many. Let your child guess why.</p>
+  </details>
+</section>
+
+<section class="kp" id="kp3">
+  <h2><span class="num">3</span><span lang="zh">补出另一半</span><span lang="en">Drawing the Other Half</span></h2>
+  <div class="explain">
+    <p lang="zh">湖边的山和它的倒影，就像沿着水面对折过一样。水面就是对称轴。</p>
+    <p lang="en">A mountain and its reflection in a lake look as if they were folded along the water. The water is the line of symmetry.</p>
+    <p class="key" lang="zh">怎样画出另一半？一格一格地找：左边的格子离对称轴有几格，右边对应的格子就离它几格，而且在同一行。</p>
+    <p class="key" lang="en">How do we draw the other half? Go square by square: a square on the left and its partner on the right are the same distance from the line, in the same row.</p>
+    <p lang="zh">因为对折后它们要重合，所以到折线的距离必须一样。</p>
+    <p lang="en">They land on each other when folded, so their distances to the fold must be equal.</p>
+  </div>
+  <div class="visual">
+    <mq-mirror-grid cols="8" rows="6" axis="v" cells="2-3,3-2" both></mq-mirror-grid>
+    <p class="try" lang="zh">随便点一格，看看它的伙伴出现在哪里。离红线越远，伙伴也越远。</p>
+    <p class="try" lang="en">Tap any square and see where its partner appears. The farther from the red line, the farther its partner.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">剪纸火箭只画了左半边。点格子，补出右半边。</p>
+    <p lang="en">Only the left half of this paper rocket is drawn. Tap squares to finish the right half.</p>
+      <mq-mirror-grid id="mg1" cols="8" rows="6" axis="v" cells="1-4,2-3,2-4,3-2,3-4,4-1,5-1,5-3"></mq-mirror-grid>
+      <mq-task for="mg1" answer="1" hint-zh="数一数每个格子离红线几格，在同一行的另一边数同样多。" hint-en="Count how far each square is from the red line, then count the same on the other side of that row."></mq-task>
+    </div>
+    <div class="q">
+      <p lang="zh">红线是水面。画出山的倒影。</p>
+    <p lang="en">The red line is the water. Draw the reflection of the mountains.</p>
+      <mq-mirror-grid id="mg2" cols="8" rows="6" axis="h" cells="3-1,2-2,1-3,2-4,3-5,2-6,3-7"></mq-mirror-grid>
+      <mq-task for="mg2" answer="1" hint-zh="山顶离水面最远，倒影里它也离水面最远。" hint-en="The peak is farthest from the water, and so is its reflection."></mq-task>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">常见错误是把左半边原样搬过去，而不是翻过去。可以拿一面小镜子立在红线上，看镜子里的样子。让孩子说出"离红线 3 格，那边也是 3 格"，再动手点。</p>
+    <p lang="en">A common mistake is copying the half across instead of flipping it. Stand a small mirror on the red line and look. Have your child say "3 squares from the line here, so 3 squares there" before tapping.</p>
+  </details>
+</section>
+
+<section class="kp advanced" id="adv">
+  <h2><span class="num">★</span><span lang="zh">拔高：对角线和正多边形</span><span lang="en">Challenge: Diagonals and Regular Shapes</span><span class="tag"><span lang="zh">选做</span><span lang="en">Optional</span></span></h2>
+  <h3 class="sub"><span lang="zh">① 长方形的对角线</span><span lang="en">① The diagonal of a rectangle</span></h3>
+  <div class="explain">
+    <p lang="zh">把一张长方形照片沿对角线分开，两个三角形一样大。那对角线是对称轴吗？</p>
+    <p lang="en">Cut a rectangular photo along its diagonal and you get two equal triangles. So is the diagonal a line of symmetry?</p>
+    <p class="key" lang="zh">不是。折过去以后，长边压在短边上，对不齐。一样大还不够，折过去要完全重合才行。</p>
+    <p class="key" lang="en">No. When folded, a long side lands on a short side, so the edges do not line up. Equal size is not enough. The halves must match when folded.</p>
+  </div>
+  <div class="visual">
+    <mq-fold shape="rectangle" lines="33.69,146.31,0,90"></mq-fold>
+    <p class="try" lang="zh">先沿对角线折，再横着折、竖着折。</p>
+    <p class="try" lang="en">Fold along the diagonals first, then level and upright.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">那么正方形纸巾沿对角线对折，两边能完全重合吗？为什么？</p>
+    <p lang="en">What about a square napkin folded along its diagonal? Do the halves match, and why?</p>
+      <mq-choice hint-zh="长方形对不齐，是因为长边碰到了短边。正方形有长短边吗？" hint-en="The rectangle failed because a long side met a short side. Does a square have long and short sides?"><button><span lang="zh">不能，和长方形一样</span><span lang="en">No, just like the rectangle</span></button><button data-correct><span lang="zh">能，因为四条边一样长</span><span lang="en">Yes, because all four sides are equal</span></button><button><span lang="zh">能，因为两半一样大</span><span lang="en">Yes, because the halves are the same size</span></button></mq-choice>
+    </div>
+  </div>
+  <h3 class="sub"><span lang="zh">② 边越多，对称轴越多</span><span lang="en">② More sides, more lines</span></h3>
+  <div class="explain">
+    <p lang="zh">等边三角形有 3 条对称轴，正方形有 4 条。蜂巢的每个小格是正六边形，它有几条？</p>
+    <p lang="en">A triangle with equal sides has 3 lines of symmetry and a square has 4. Each cell of a honeycomb is a regular hexagon. How many does it have?</p>
+    <p class="key" lang="zh">边都一样长、角都一样大的图形叫<span class="term">正多边形</span>。它有几条边，就有几条对称轴。</p>
+    <p class="key" lang="en">A shape with all sides equal and all angles equal is a <span class="term">regular polygon</span>. It has as many lines of symmetry as sides.</p>
+  </div>
+  <div class="visual">
+    <mq-fold shape="hexagon" lines="90,60,30,0,150,120"></mq-fold>
+    <p class="try" lang="zh">六条折线都试一试，数一数。</p>
+    <p class="try" lang="en">Try all six folds and count.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">停车标志是正八边形。它有几条对称轴？</p>
+    <p lang="en">A stop sign is a regular octagon with 8 sides. How many lines of symmetry does it have?</p>
+      <mq-fill answer="8" hint-zh="有几条边，就有几条对称轴。" hint-en="It has as many lines as sides."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">先让孩子猜长方形的对角线是不是对称轴，再动手折，猜错了印象更深。拿一张 A4 纸折一下就能验证。对正六边形可以追问：哪几条折线穿过角，哪几条穿过边的中间？</p>
+    <p lang="en">Have your child guess about the rectangle's diagonal before folding. A wrong guess makes it stick. Any sheet of paper will show it. For the hexagon, ask which folds go through corners and which go through the middles of sides.</p>
+  </details>
+</section>
+
+<section class="kp capstone" id="cap">
+  <h2><span class="num">🏁</span><span lang="zh">综合练习</span><span lang="en">Putting It Together</span></h2>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">要做一张折叠贺卡，打开后左右两边对称。哪个词最合适？</p>
+    <p lang="en">You want a folded card whose left and right sides match when it opens. Which word works?</p>
+      <mq-choice hint-zh="从中间那个字母竖着折，两边的字母要能对上。" hint-en="Fold down the middle letter. The letters on both sides must match."><button>DAD</button><button data-correct>MOM</button><button>POP</button></mq-choice>
+    </div>
+    <div class="q">
+      <p lang="zh">把一张纸对折一次，在折好的纸上剪 3 个小圆洞，洞都不碰到折线。打开后一共有几个洞？</p>
+    <p lang="en">Fold a sheet of paper once and cut 3 small round holes through it, none touching the fold. How many holes are there when you open it?</p>
+      <mq-fill answer="6" expr="3*2" hint-zh="剪的时候纸有两层，每个洞在折线的另一边都有一个伙伴。" hint-en="The paper had two layers, so every hole has a partner across the fold."></mq-fill>
+    </div>
+  </div>
+</section>
+
+<section class="summary">
+  <h2><span lang="zh">小结</span><span lang="en">Summary</span></h2>
+  <ul lang="zh">
+    <li>沿一条直线对折，两边完全重合，就是对称图形。折线是对称轴。</li>
+    <li>对称轴可能没有，可能有 1 条，也可能不止 1 条。</li>
+    <li>两边对应的格子离对称轴一样远。</li>
+  </ul>
+  <ul lang="en">
+    <li>A shape is symmetric when it folds along a line and both halves match. The fold is the line of symmetry.</li>
+    <li>A shape can have no line of symmetry, one, or more than one.</li>
+    <li>Partner squares are the same distance from the line.</li>
+  </ul>
+  <button class="btn ghost reset-lesson" type="button"><span lang="zh">重新做一遍</span><span lang="en">Start over</span></button>
+</section>
+
+</main>
+<script type="module" src="../assets/core/lesson.js"></script>
+</body>
+</html>

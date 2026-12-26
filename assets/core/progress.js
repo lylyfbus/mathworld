@@ -7,18 +7,21 @@ import { send } from './account.js';
 
 export function initProgress(lessonId) {
   const exercises = [...document.querySelectorAll('mq-fill, mq-choice, mq-task')];
+  // Progress is saved by exercise number: the place on the page, unless data-n fixes it. When a new
+  // exercise goes into a published lesson, data-n keeps the old ones on their old numbers.
+  const numbers = exercises.map((e, i) => Number(e.dataset.n ?? i));
   const sections = [...document.querySelectorAll('section.kp')];
   const nav = document.querySelector('nav.progress');
   const saved = readProgress(lessonId);
-  const solved = new Set(saved.solved.filter((i) => i < exercises.length));
+  const solved = new Set(saved.solved.filter((n) => numbers.includes(n)));
   const { reset } = saved;
   let finished = saved.done;
   const save = () =>
     send(lessonId, saveProgress(lessonId, { solved: [...solved], total: exercises.length, done: finished, at: Date.now(), reset }));
 
-  for (const i of solved) exercises[i].restore?.();
+  for (const n of solved) exercises[numbers.indexOf(n)].restore?.();
   // Anything answered while the account was still loading.
-  exercises.forEach((e, i) => e.solved && solved.add(i));
+  exercises.forEach((e, i) => e.solved && solved.add(numbers[i]));
 
   const dots = sections.map((section, i) => {
     const a = document.createElement('a');
@@ -86,7 +89,7 @@ export function initProgress(lessonId) {
   document.addEventListener('mq-result', (e) => {
     const i = exercises.indexOf(e.target);
     if (i < 0) return;
-    solved.add(i);
+    solved.add(numbers[i]);
     save();
     update();
   });

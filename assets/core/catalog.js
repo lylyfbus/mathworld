@@ -20,6 +20,10 @@ export const COURSES = [
         { id: 'g4-decimals', zh: '小数', en: 'Decimals', mins: 30 },
         { id: 'g4-decimal-operations', zh: '小数四则运算', en: 'Operations with Decimals', mins: 30 },
       ] },
+      { zh: '测量和图形', en: 'Measurement and Shapes', lessons: [
+        { id: 'g4-measures', zh: '计量单位的乘除', en: 'Multiplying and Dividing Measures', mins: 30 },
+        { id: 'g4-symmetry', zh: '对称', en: 'Symmetry', mins: 30 },
+      ] },
     ],
   },
 ];

@@ -22,14 +22,14 @@
 <section class="goals">
   <h2><span lang="zh">这节课学什么</span><span lang="en">What we will learn</span></h2>
   <ul lang="zh">
-    <li>十分位和百分位：把 1 分成 10 份、100 份</li>
+    <li>十分位、百分位、千分位：把 1 分成 10 份、100 份、1000 份</li>
     <li>用数位表读出每个数字的意义</li>
     <li>小数和分数互相转换</li>
     <li>比较小数的大小</li>
     <li>把小数四舍五入</li>
   </ul>
   <ul lang="en">
-    <li>Tenths and hundredths: 1 cut into 10 or 100 equal parts</li>
+    <li>Tenths, hundredths and thousandths: 1 cut into 10, 100 or 1000 equal parts</li>
     <li>Read the value of each digit with a place-value chart</li>
     <li>Change between decimals and fractions</li>
     <li>Compare decimals</li>
@@ -58,13 +58,13 @@
       <p lang="zh">1 厘米有 10 毫米。一只瓢虫长 7 毫米，也就是十分之七厘米。写成小数是多少厘米？</p>
       <p lang="en">There are 10 millimetres in 1 centimetre. A ladybird is 7 millimetres long, or seven tenths of a centimetre. What is that as a decimal?</p>
       <span class="eq"><span class="frac"><span>7</span><span>10</span></span> =</span>
-      <mq-fill answer="0.7" expr="7/10" hint-zh="7 个十分之一。先写 0 和小数点，再在十分位上写 7。" hint-en="7 tenths. Write 0 and the point, then 7 in the tenths place."></mq-fill>
+      <mq-fill data-n="0" answer="0.7" expr="7/10" hint-zh="7 个十分之一。先写 0 和小数点，再在十分位上写 7。" hint-en="7 tenths. Write 0 and the point, then 7 in the tenths place."></mq-fill>
     </div>
     <div class="q">
       <p lang="zh">1 升的果汁喝到只剩 0.4 升。把整个正方形当作 1 升，涂出剩下的，再按"检查"。</p>
       <p lang="en">A 1-litre bottle of juice has 0.4 litres left. The whole square is 1 litre. Shade what is left, then press Check.</p>
       <mq-hundred-grid id="grid1" mode="tenths" nocaption></mq-hundred-grid>
-      <mq-task for="grid1" answer="0.4" hint-zh="0.4 是 4 个十分之一，也就是 4 条。" hint-en="0.4 is 4 tenths, so 4 strips."></mq-task>
+      <mq-task data-n="1" for="grid1" answer="0.4" hint-zh="0.4 是 4 个十分之一，也就是 4 条。" hint-en="0.4 is 4 tenths, so 4 strips."></mq-task>
     </div>
   </div>
   <details class="parent-tip">
@@ -95,13 +95,13 @@
       <p lang="zh">一块橡皮 0.25 元。把整个正方形当作 1 元，涂出这块橡皮的价钱，再按"检查"。</p>
       <p lang="en">An eraser costs 0.25 dollars. The whole square is 1 dollar. Shade the price, then press Check.</p>
       <mq-hundred-grid id="grid2" mode="hundredths" nocaption></mq-hundred-grid>
-      <mq-task for="grid2" answer="0.25" hint-zh="0.25 是 2 整条再加 5 小格。" hint-en="0.25 is 2 full strips and 5 more small squares."></mq-task>
+      <mq-task data-n="2" for="grid2" answer="0.25" hint-zh="0.25 是 2 整条再加 5 小格。" hint-en="0.25 is 2 full strips and 5 more small squares."></mq-task>
     </div>
     <div class="q">
       <p lang="zh">一颗糖 9 分钱，也就是百分之九元。写成小数是多少元？</p>
       <p lang="en">A sweet costs 9 cents, or nine hundredths of a dollar. What is that as a decimal?</p>
       <span class="eq"><span class="frac"><span>9</span><span>100</span></span> =</span>
-      <mq-fill answer="0.09" expr="9/100" hint-zh="只有 9 小格，连一整条都不到，所以十分位上是 0。" hint-en="Only 9 small squares, not even one full strip, so the tenths digit is 0."></mq-fill>
+      <mq-fill data-n="3" answer="0.09" expr="9/100" hint-zh="只有 9 小格，连一整条都不到，所以十分位上是 0。" hint-en="Only 9 small squares, not even one full strip, so the tenths digit is 0."></mq-fill>
     </div>
   </div>
   <details class="parent-tip">
@@ -131,7 +131,7 @@
     <div class="q">
       <p lang="zh">小票上是 23.45 元。里面的 4 表示多少元？</p>
       <p lang="en">The receipt says 23.45 dollars. How many dollars is the 4 worth?</p>
-      <mq-choice hint-zh="4 站在小数点右边第一位，是十分位。" hint-en="The 4 stands in the first place after the point, the tenths place.">
+      <mq-choice data-n="4" hint-zh="4 站在小数点右边第一位，是十分位。" hint-en="The 4 stands in the first place after the point, the tenths place.">
         <button>4</button>
         <button data-correct>0.4</button>
         <button>0.04</button>
@@ -140,7 +140,7 @@
     <div class="q">
       <p lang="zh">钱包里有 6 个 1 元、8 个 1 分，没有 1 角的。一共多少元？</p>
       <p lang="en">A purse holds six 1-dollar coins and 8 pennies, but no dimes. How many dollars is that?</p>
-      <mq-fill answer="6.08" expr="6+0.08" hint-zh="十分位上一个也没有，要写 0 占位。" hint-en="There are no tenths, so a 0 must hold that place."></mq-fill>
+      <mq-fill data-n="5" answer="6.08" expr="6+0.08" hint-zh="十分位上一个也没有，要写 0 占位。" hint-en="There are no tenths, so a 0 must hold that place."></mq-fill>
     </div>
   </div>
   <details class="parent-tip">
@@ -176,13 +176,13 @@
       <p lang="zh">水瓶里还有 0.9 升水。把 0.9 写成分数，用斜线输入，比如 3/10。</p>
       <p lang="en">A bottle has 0.9 litres of water left. Write 0.9 as a fraction. Type it with a slash, like 3/10.</p>
       <span class="eq">0.9 =</span>
-      <mq-fill answer="9/10" hint-zh="0.9 是一位小数，所以是十分之几，分母是 10。" hint-en="0.9 has one decimal place, so it is some tenths. The denominator is 10."></mq-fill>
+      <mq-fill data-n="6" answer="9/10" hint-zh="0.9 是一位小数，所以是十分之几，分母是 10。" hint-en="0.9 has one decimal place, so it is some tenths. The denominator is 10."></mq-fill>
     </div>
     <div class="q">
       <p lang="zh">朵朵的跳远成绩是下面这么多米。记分牌只能显示小数，应该写多少？</p>
       <p lang="en">This is Mia's long jump in metres. The scoreboard only shows decimals. What should it say?</p>
       <span class="eq">3<span class="frac"><span>41</span><span>100</span></span> =</span>
-      <mq-fill answer="3.41" expr="3+41/100" hint-zh="整数 3 写在小数点左边，41 个百分之一写在右边。" hint-en="The whole number 3 goes left of the point and the 41 hundredths go to the right."></mq-fill>
+      <mq-fill data-n="7" answer="3.41" expr="3+41/100" hint-zh="整数 3 写在小数点左边，41 个百分之一写在右边。" hint-en="The whole number 3 goes left of the point and the 41 hundredths go to the right."></mq-fill>
     </div>
   </div>
   <details class="parent-tip">
@@ -194,7 +194,44 @@
 
 <!-- 5 -->
 <section class="kp" id="kp5">
-  <h2><span class="num">5</span><span lang="zh">比较大小</span><span lang="en">Comparing Decimals</span></h2>
+  <h2><span class="num">5</span><span lang="zh">千分位</span><span lang="en">Thousandths</span></h2>
+  <div class="explain">
+    <p lang="zh">短跑比赛里，两个人的成绩有时到百分之一秒还一样，裁判就要看千分之一秒。</p>
+    <p lang="en">In a sprint, two runners can have the same time even to a hundredth of a second. Then the judges look at thousandths.</p>
+    <p lang="zh">把百分之一再平均分成 10 份，每份是 <span class="frac"><span>1</span><span>1000</span></span> = 0.001，这一位叫<span class="term">千分位</span>。</p>
+    <p lang="en">Cut a hundredth into 10 equal parts and each is <span class="frac"><span>1</span><span>1000</span></span> = 0.001. This is the <span class="term">thousandths</span> place.</p>
+    <p class="key" lang="zh">三位小数就是千分之几：0.125 = <span class="frac"><span>125</span><span>1000</span></span>。它有 1 个十分之一、2 个百分之一、5 个千分之一。</p>
+    <p class="key" lang="en">Three decimal places mean thousandths: 0.125 = <span class="frac"><span>125</span><span>1000</span></span>. It has 1 tenth, 2 hundredths and 5 thousandths.</p>
+  </div>
+  <div class="visual">
+    <mq-place-value value="0.125" ints="1" places="3" editable expand></mq-place-value>
+    <mq-number-line min="0.12" max="0.13" step="0.001" point="0.125"></mq-number-line>
+    <p class="try" lang="zh">改一改最右边的数字，看看千分位变了多少。下面的数线把 0.12 到 0.13 又分成了 10 份。</p>
+    <p class="try" lang="en">Change the last digit and see what the thousandths do. Below, the line from 0.12 to 0.13 is cut into 10 parts.</p>
+  </div>
+  <div class="practice">
+<div class="q">
+      <p lang="zh">1 千克有 1000 克。一盒蓝莓重 125 克，写成小数是多少千克？</p>
+      <p lang="en">There are 1000 grams in 1 kilogram. A box of blueberries weighs 125 grams. How many kilograms is that as a decimal?</p>
+      <span class="eq"><span class="frac"><span>125</span><span>1000</span></span> =</span>
+      <mq-fill data-n="13" answer="0.125" expr="125/1000" hint-zh="分母是 1000，所以是三位小数。" hint-en="The denominator is 1000, so there are three decimal places."></mq-fill>
+    </div>
+    <div class="q">
+      <p lang="zh">百米赛跑，两人都跑了 9.78 秒多一点。小北是 9.784 秒，小晨是 9.781 秒。谁更快？</p>
+    <p lang="en">In a 100-metre race both runners took a little over 9.78 seconds. Ben took 9.784 s and Cara took 9.781 s. Who was faster?</p>
+      <mq-choice data-n="16" hint-zh="前面几位都一样，只要比千分位。用的时间少的人更快。" hint-en="The other digits are the same, so compare the thousandths. Less time is faster."><button><span lang="zh">小北</span><span lang="en">Ben</span></button><button data-correct><span lang="zh">小晨</span><span lang="en">Cara</span></button><button><span lang="zh">一样快</span><span lang="en">The same</span></button></mq-choice>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">千分位和前面的规律一样：每往右一位，就再分成 10 份。1 克是 0.001 千克，1 毫升是 0.001 升，厨房秤和量杯都能拿来说。常见错误是少写占位的 0，比如把 5/1000 写成 0.5 或 0.05，应该是 0.005。</p>
+    <p lang="en">Thousandths follow the same pattern: each place to the right is cut into 10 again. 1 gram is 0.001 kg and 1 millilitre is 0.001 L, so kitchen scales and measuring cups are good examples. A common mistake is leaving out the zeros: 5/1000 is 0.005, not 0.5 or 0.05.</p>
+  </details>
+</section>
+
+<!-- 6 -->
+<section class="kp" id="kp6">
+  <h2><span class="num">6</span><span lang="zh">比较大小</span><span lang="en">Comparing Decimals</span></h2>
   <div class="explain">
     <p lang="zh">两瓶果汁一样贵，一瓶 0.5 升，一瓶 0.45 升。买哪瓶划算？45 看起来比 5 大，可是不能这样比。</p>
     <p lang="en">Two bottles of juice cost the same. One holds 0.5 litres and the other 0.45 litres. Which is the better buy? 45 looks bigger than 5, but that is not how to compare.</p>
@@ -215,7 +252,7 @@
     <div class="q">
       <p lang="zh">红丝带长 0.6 米，蓝丝带长 0.58 米。0.6 ○ 0.58，○ 里填什么？</p>
       <p lang="en">A red ribbon is 0.6 metres long and a blue one is 0.58 metres. 0.6 ○ 0.58. Which sign goes in the ○?</p>
-      <mq-choice hint-zh="先比十分位：6 和 5 哪个大？" hint-en="Compare the tenths first: which is more, 6 or 5?">
+      <mq-choice data-n="8" hint-zh="先比十分位：6 和 5 哪个大？" hint-en="Compare the tenths first: which is more, 6 or 5?">
         <button data-correct>&gt;</button>
         <button>&lt;</button>
         <button>=</button>
@@ -224,7 +261,7 @@
     <div class="q">
       <p lang="zh">三只蜗牛分别爬了 0.3 米、0.27 米和 0.32 米。爬得最短的是哪一个？</p>
       <p lang="en">Three snails crawl 0.3, 0.27 and 0.32 metres. Which distance is the shortest?</p>
-      <mq-choice hint-zh="把 0.3 看成 0.30，再比十分位，然后比百分位。" hint-en="Think of 0.3 as 0.30. Compare the tenths, then the hundredths.">
+      <mq-choice data-n="9" hint-zh="把 0.3 看成 0.30，再比十分位，然后比百分位。" hint-en="Think of 0.3 as 0.30. Compare the tenths, then the hundredths.">
         <button>0.3</button>
         <button data-correct>0.27</button>
         <button>0.32</button>
@@ -238,9 +275,9 @@
   </details>
 </section>
 
-<!-- 6 -->
-<section class="kp" id="kp6">
-  <h2><span class="num">6</span><span lang="zh">四舍五入</span><span lang="en">Rounding</span></h2>
+<!-- 7 -->
+<section class="kp" id="kp7">
+  <h2><span class="num">7</span><span lang="zh">四舍五入</span><span lang="en">Rounding</span></h2>
   <div class="explain">
     <p lang="zh">去公园要走 2.7 公里。告诉朋友时，说"大约 3 公里"就够了。</p>
     <p lang="en">The park is 2.7 kilometres away. When you tell a friend, "about 3 kilometres" is enough.</p>
@@ -262,13 +299,13 @@
       <p lang="zh">小狗重 6.3 千克。四舍五入到整数，大约是几千克？</p>
       <p lang="en">A puppy weighs 6.3 kilograms. Round to the nearest whole number. About how many kilograms is it?</p>
       <span class="eq">6.3 ≈</span>
-      <mq-fill answer="6" hint-zh="看十分位：3 比 5 小，舍去。" hint-en="Look at the tenths digit: 3 is less than 5, so round down."></mq-fill>
+      <mq-fill data-n="10" answer="6" hint-zh="看十分位：3 比 5 小，舍去。" hint-en="Look at the tenths digit: 3 is less than 5, so round down."></mq-fill>
     </div>
     <div class="q">
       <p lang="zh">一袋苹果重 3.86 千克，可是秤只显示一位小数。它会显示多少？</p>
       <p lang="en">A bag of apples weighs 3.86 kilograms, but the scale shows only 1 decimal place. What will it show?</p>
       <span class="eq">3.86 ≈</span>
-      <mq-fill answer="3.9" hint-zh="看百分位：6 不小于 5，十分位的 8 要进 1。" hint-en="Look at the hundredths digit: 6 is 5 or more, so the 8 in the tenths place goes up by 1."></mq-fill>
+      <mq-fill data-n="11" answer="3.9" hint-zh="看百分位：6 不小于 5，十分位的 8 要进 1。" hint-en="Look at the hundredths digit: 6 is 5 or more, so the 8 in the tenths place goes up by 1."></mq-fill>
     </div>
   </div>
   <details class="parent-tip">
@@ -280,12 +317,12 @@
 
 <!-- advanced -->
 <section class="kp advanced" id="adv">
-  <h2><span class="num">★</span><span lang="zh">拔高：千分位，和"中间还有数"</span><span lang="en">Challenge: Thousandths, and the Numbers in Between</span><span class="tag"><span lang="zh">选做</span><span lang="en">Optional</span></span></h2>
+  <h2><span class="num">★</span><span lang="zh">拔高：两个小数中间还有数</span><span lang="en">Challenge: The Numbers in Between</span><span class="tag"><span lang="zh">选做</span><span lang="en">Optional</span></span></h2>
   <div class="explain">
-    <p lang="zh">短跑比赛里，两个人的成绩有时到百分之一秒还一样，裁判就要看千分之一秒。</p>
-    <p lang="en">In a sprint, two runners can have the same time even to a hundredth of a second. Then the judges look at thousandths.</p>
-    <p lang="zh">把百分之一再分成 10 份，每份是 <span class="frac"><span>1</span><span>1000</span></span> = 0.001，这一位叫<span class="term">千分位</span>。这样可以一直分下去。</p>
-    <p lang="en">Cut a hundredth into 10 parts and each is <span class="frac"><span>1</span><span>1000</span></span> = 0.001. This is the <span class="term">thousandths</span> place. We can keep cutting forever.</p>
+    <p lang="zh">5 和 6 之间没有别的整数。那 0.3 和 0.4 之间有没有别的小数？</p>
+    <p lang="en">No whole number sits between 5 and 6. Are there any decimals between 0.3 and 0.4?</p>
+    <p lang="zh">有。每一格都能再平均分成 10 份，分完还可以接着分，永远分不完。</p>
+    <p lang="en">Yes. Every gap can be cut into 10 equal parts, and each of those can be cut again. It never ends.</p>
     <p class="key" lang="zh">所以任意两个小数之间，总能再找到别的小数。0.3 和 0.4 之间有 0.31、0.32…；0.31 和 0.32 之间又有 0.311、0.312…</p>
     <p class="key" lang="en">So between any two decimals there are always more decimals. Between 0.3 and 0.4 are 0.31, 0.32…; between 0.31 and 0.32 are 0.311, 0.312…</p>
   </div>
@@ -298,13 +335,7 @@
     <div class="q">
       <p lang="zh">一根绳子比 0.3 米长，比 0.4 米短，长度正好在它们正中间。它长多少米？</p>
       <p lang="en">A rope is longer than 0.3 metres and shorter than 0.4 metres, exactly halfway between. How many metres long is it?</p>
-      <mq-fill answer="0.35" expr="(0.3+0.4)/2" hint-zh="把 0.3 和 0.4 看成 0.30 和 0.40。30 和 40 的正中间是几？" hint-en="Think of them as 0.30 and 0.40. What is halfway between 30 and 40?"></mq-fill>
-    </div>
-    <div class="q">
-      <p lang="zh">1 千克有 1000 克。一盒蓝莓重 125 克，写成小数是多少千克？</p>
-      <p lang="en">There are 1000 grams in 1 kilogram. A box of blueberries weighs 125 grams. How many kilograms is that as a decimal?</p>
-      <span class="eq"><span class="frac"><span>125</span><span>1000</span></span> =</span>
-      <mq-fill answer="0.125" expr="125/1000" hint-zh="分母是 1000，所以是三位小数。" hint-en="The denominator is 1000, so there are three decimal places."></mq-fill>
+      <mq-fill data-n="12" answer="0.35" expr="(0.3+0.4)/2" hint-zh="把 0.3 和 0.4 看成 0.30 和 0.40。30 和 40 的正中间是几？" hint-en="Think of them as 0.30 and 0.40. What is halfway between 30 and 40?"></mq-fill>
     </div>
   </div>
   <details class="parent-tip">
@@ -321,7 +352,7 @@
     <div class="q">
       <p lang="zh">三个同学跑 50 米：小安用了 9.8 秒，小北用了 9.75 秒，小晨用了 10.1 秒。谁跑得最快？（用的时间最少的人最快。）</p>
       <p lang="en">Three children run 50 metres: Ann takes 9.8 seconds, Ben takes 9.75 seconds and Cara takes 10.1 seconds. Who is the fastest? (The fastest runner takes the least time.)</p>
-      <mq-choice hint-zh="先比个位，再比十分位。9.8 可以看成 9.80。" hint-en="Compare the ones first, then the tenths. Think of 9.8 as 9.80.">
+      <mq-choice data-n="14" hint-zh="先比个位，再比十分位。9.8 可以看成 9.80。" hint-en="Compare the ones first, then the tenths. Think of 9.8 as 9.80.">
         <button><span lang="zh">小安 9.8</span><span lang="en">Ann 9.8</span></button>
         <button data-correct><span lang="zh">小北 9.75</span><span lang="en">Ben 9.75</span></button>
         <button><span lang="zh">小晨 10.1</span><span lang="en">Cara 10.1</span></button>
@@ -330,7 +361,7 @@
     <div class="q">
       <p lang="zh">一根绳子长 3<span class="frac"><span>47</span><span>100</span></span> 米。先把它写成小数，再保留一位小数，大约是多少米？</p>
       <p lang="en">A rope is 3<span class="frac"><span>47</span><span>100</span></span> metres long. Write it as a decimal, then round it to 1 decimal place. About how many metres is it?</p>
-      <mq-fill answer="3.5" hint-zh="先写成 3.47，再看百分位上的 7。" hint-en="First write 3.47, then look at the 7 in the hundredths place."></mq-fill>
+      <mq-fill data-n="15" answer="3.5" hint-zh="先写成 3.47，再看百分位上的 7。" hint-en="First write 3.47, then look at the 7 in the hundredths place."></mq-fill>
       <span lang="zh">米</span><span lang="en">metres</span>
     </div>
   </div>
@@ -339,16 +370,16 @@
 <section class="summary">
   <h2><span lang="zh">小结</span><span lang="en">Summary</span></h2>
   <ul lang="zh">
-    <li>十分位：1/10 = 0.1。百分位：1/100 = 0.01。</li>
+    <li>十分位：1/10 = 0.1。百分位：1/100 = 0.01。千分位：1/1000 = 0.001。</li>
     <li>每往右一位，缩小到原来的十分之一。没有的数位用 0 占位。</li>
-    <li>一位小数是十分之几，两位小数是百分之几。末尾添 0 大小不变：0.3 = 0.30。</li>
+    <li>一位小数是十分之几，两位小数是百分之几，三位小数是千分之几。末尾添 0 大小不变：0.3 = 0.30。</li>
     <li>比较大小：从最高位开始一位一位比，不看数字的个数。</li>
     <li>四舍五入：看保留位的下一位，0–4 舍，5–9 入。</li>
   </ul>
   <ul lang="en">
-    <li>Tenths: 1/10 = 0.1. Hundredths: 1/100 = 0.01.</li>
+    <li>Tenths: 1/10 = 0.1. Hundredths: 1/100 = 0.01. Thousandths: 1/1000 = 0.001.</li>
     <li>Each place to the right is one tenth as much. An empty place needs a 0.</li>
-    <li>One decimal place means tenths and two mean hundredths. A zero at the end changes nothing: 0.3 = 0.30.</li>
+    <li>One decimal place means tenths, two mean hundredths and three mean thousandths. A zero at the end changes nothing: 0.3 = 0.30.</li>
     <li>To compare, go place by place from the biggest place. The number of digits does not matter.</li>
     <li>To round, look at the next digit: 0–4 round down, 5–9 round up.</li>
   </ul>

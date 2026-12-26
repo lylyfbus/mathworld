@@ -57,6 +57,11 @@ for (const file of files) {
     }
   });
 
+  test(`${file}: exercise numbers are all different`, () => {
+    const numbers = (html.match(/<mq-(fill|choice|task)\b[^>]*>/g) || []).map((tag, i) => Number(attr(tag, 'data-n') ?? i));
+    assert.equal(new Set(numbers).size, numbers.length);
+  });
+
   test(`${file}: is in the catalog under the same title`, () => {
     const id = file.replace('.html', '');
     const entry = COURSES.flatMap(lessonsOf).find((l) => l.id === id);
