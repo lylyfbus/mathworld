@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>体积 · Volume</title>
+<link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body class="g4" data-lesson="g4-volume">
+
+<header class="lesson-head">
+  <div class="crumb"><a href="../index.html"><span lang="zh">← 全部课程</span><span lang="en">← All lessons</span></a></div>
+  <h1><span lang="zh">体积</span><span lang="en">Volume</span></h1>
+  <button class="lang-toggle" type="button"></button>
+  <p class="meta"><span lang="zh">四年级 · 约 30 分钟</span><span lang="en">Grade 4 · about 30 minutes</span></p>
+</header>
+
+<nav class="progress" aria-label="Progress"></nav>
+
+<main>
+
+<section class="goals">
+  <h2><span lang="zh">这节课学什么</span><span lang="en">What we will learn</span></h2>
+  <ul lang="zh">
+    <li>知道体积是什么，会数立方厘米</li>
+    <li>用长 × 宽 × 高算长方体的体积</li>
+    <li>选对单位：立方厘米还是立方米</li>
+  </ul>
+  <ul lang="en">
+    <li>Know what volume means and count cubic centimetres</li>
+    <li>Find the volume of a cuboid with length × width × height</li>
+    <li>Choose between cubic centimetres and cubic metres</li>
+  </ul>
+</section>
+
+<section class="kp" id="kp1">
+  <h2><span class="num">1</span><span lang="zh">体积和立方厘米</span><span lang="en">Volume and Cubic Centimetres</span></h2>
+  <div class="explain">
+    <p lang="zh">往装满水的杯子里放一块石头，水会溢出来，因为石头占了地方。物体占多大的地方，就是它的<span class="term">体积</span>。</p>
+    <p lang="en">Drop a stone into a full glass and water spills over, because the stone takes up space. The amount of space something takes up is its <span class="term">volume</span>.</p>
+    <p lang="zh">量长度用 1 厘米的线段，量面积用 1 平方厘米的正方形，量体积就用棱长 1 厘米的正方体。它的体积是 <b>1 立方厘米</b>，写作 1 cm³，差不多是一颗骰子那么大。</p>
+    <p lang="en">We measure length with 1 cm lines and area with 1 cm squares. For volume we use cubes with 1 cm edges. Each is <b>1 cubic centimetre</b>, written 1 cm³, about the size of a dice.</p>
+    <p class="key" lang="zh">用几个这样的小方块拼成，体积就是几立方厘米。形状变了，块数不变，体积就不变。</p>
+    <p class="key" lang="en">The number of these cubes is the volume in cubic centimetres. If the shape changes but the number of cubes does not, the volume stays the same.</p>
+  </div>
+  <div class="visual">
+    <div class="pair"><mq-cubes heights="1,1,1,1" nocaption readonly></mq-cubes><mq-cubes heights="2,1;1,0" nocaption readonly></mq-cubes></div>
+    <p class="try" lang="zh">样子不同，体积一样吗？数一数。</p>
+    <p class="try" lang="en">They look different. Is the volume the same? Count the cubes.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">每个小方块是 1 立方厘米。这个积木的体积是多少立方厘米？</p>
+    <p lang="en">Each small cube is 1 cm³. What is the volume of this block shape in cubic centimetres?</p>
+      <mq-cubes heights="2,2,1;1,1,1" data-count nocaption readonly></mq-cubes>
+      <mq-fill answer="8" expr="6+2" hint-zh="下面一层 6 块，上面一层 2 块。" hint-en="There are 6 in the bottom layer and 2 on top."></mq-fill>
+      <span lang="zh">立方厘米</span><span lang="en">cm³</span>
+    </div>
+    <div class="q">
+      <p lang="zh">把一团橡皮泥从球捏成长条，它的体积会怎样？</p>
+    <p lang="en">You roll a ball of clay into a long snake. What happens to its volume?</p>
+      <mq-choice hint-zh="橡皮泥没有增加，也没有减少。" hint-en="No clay was added or taken away."><button><span lang="zh">变大了，因为更长</span><span lang="en">It grows, because it is longer</span></button><button><span lang="zh">变小了，因为更细</span><span lang="en">It shrinks, because it is thinner</span></button><button data-correct><span lang="zh">不变</span><span lang="en">It stays the same</span></button></mq-choice>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">别急着教公式。先用方块积木搭几个形状，数一数体积，让孩子明白体积就是"几个小方块"。面积和体积容易混：面积是铺满一个面，体积是填满整个空间。</p>
+    <p lang="en">Do not rush to the formula. Build a few shapes with cubes and count, so that volume clearly means "how many cubes". Area and volume are easy to mix up: area covers a surface, volume fills a space.</p>
+  </details>
+</section>
+
+<section class="kp" id="kp2">
+  <h2><span class="num">2</span><span lang="zh">长方体的体积</span><span lang="en">Volume of a Cuboid</span></h2>
+  <div class="explain">
+    <p lang="zh">一盒方糖，长边放 4 块，宽边放 3 块，叠 2 层。不打开，能知道有几块吗？</p>
+    <p lang="en">A box of sugar cubes is 4 cubes long, 3 wide and 2 layers high. Can we tell how many there are without opening it?</p>
+    <p lang="zh">一层有 3 排，每排 4 块：4 × 3 = 12 块。<br>有 2 层：12 × 2 = 24 块。</p>
+    <p lang="en">One layer has 3 rows of 4: 4 × 3 = 12 cubes.<br>There are 2 layers: 12 × 2 = 24 cubes.</p>
+    <p class="key" lang="zh">长方体的体积 = 长 × 宽 × 高</p>
+    <p class="key" lang="en">Volume of a cuboid = length × width × height</p>
+    <p lang="zh">长 × 宽算的是一层有几块，再乘高，就是乘有几层。</p>
+    <p lang="en">Length × width counts one layer. Multiplying by the height counts the layers.</p>
+  </div>
+  <div class="visual">
+    <mq-cubes l="4" w="3" h="2" edit></mq-cubes>
+    <p class="try" lang="zh">改一改长、宽、高，再把每一层拆开看看。</p>
+    <p class="try" lang="en">Change the length, width and height, then pull the layers apart.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">巧克力厂要一个正好装 30 块方巧克力的盒子。搭出一个，再按"检查"。答案不止一种。</p>
+    <p lang="en">A chocolate factory needs a box that holds exactly 30 cube-shaped chocolates. Build one, then press Check. There is more than one answer.</p>
+      <mq-cubes id="cu1" l="2" w="2" h="1" edit nocaption></mq-cubes>
+      <mq-task for="cu1" answer="30" hint-zh="哪三个数乘起来是 30？比如先想 5 × 6。" hint-en="Which three numbers multiply to 30? Try starting from 5 × 6."></mq-task>
+    </div>
+    <div class="q">
+      <p lang="zh">饭盒从里面量，长 20 厘米，宽 10 厘米，高 6 厘米。它能装多少立方厘米？</p>
+    <p lang="en">Inside, a lunch box is 20 cm long, 10 cm wide and 6 cm high. How many cubic centimetres does it hold?</p>
+      <span class="eq">20 × 10 × 6 =</span>
+      <mq-fill answer="1200" expr="20*10*6" hint-zh="先算一层：20 × 10 = 200。再乘 6。" hint-en="One layer first: 20 × 10 = 200. Then times 6."></mq-fill>
+      <span lang="zh">立方厘米</span><span lang="en">cm³</span>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">问孩子："长 × 宽算出来的是什么？"能回答"一层有几块"，就说明真的懂了，不是背公式。正方体是特殊的长方体，长、宽、高都一样，用同一个公式。</p>
+    <p lang="en">Ask, "What does length × width tell you?" If your child says "how many in one layer", they understand and are not just reciting. A cube is a special cuboid with all edges equal, so the same formula works.</p>
+  </details>
+</section>
+
+<section class="kp" id="kp3">
+  <h2><span class="num">3</span><span lang="zh">大东西用立方米</span><span lang="en">Cubic Metres for Big Things</span></h2>
+  <div class="explain">
+    <p lang="zh">如果用骰子大的方块去量一间教室，要数几亿个。量大东西，要换大方块。</p>
+    <p lang="en">Measuring a classroom with dice-sized cubes would take hundreds of millions. Big things need bigger cubes.</p>
+    <p class="key" lang="zh">棱长 1 米的正方体，体积是 <b>1 立方米</b>，写作 1 m³。公式不变，只要长、宽、高都用米。</p>
+    <p class="key" lang="en">A cube with 1 m edges has a volume of <b>1 cubic metre</b>, written 1 m³. The formula is the same, as long as every length is in metres.</p>
+    <div class="names wide"><span><b><span lang="zh">1 立方厘米</span><span lang="en">1 cm³</span></b><span lang="zh">一颗骰子</span><span lang="en">a dice</span></span><span><b><span lang="zh">1 立方米</span><span lang="en">1 m³</span></b><span lang="zh">能装下一台洗衣机</span><span lang="en">a washing machine fits inside</span></span></div>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">一间教室的体积大约是 200 ____。填哪个单位？</p>
+    <p lang="en">The volume of a classroom is about 200 ____. Which unit fits?</p>
+      <mq-choice hint-zh="200 颗骰子能装满教室吗？平方米量的又是什么？" hint-en="Would 200 dice fill a classroom? And what do square metres measure?"><button data-correct><span lang="zh">立方米</span><span lang="en">m³</span></button><button><span lang="zh">立方厘米</span><span lang="en">cm³</span></button><button><span lang="zh">平方米</span><span lang="en">m²</span></button></mq-choice>
+    </div>
+    <div class="q">
+      <p lang="zh">一个小水池长 5 米，宽 3 米，水深 2 米。池里有多少立方米水？</p>
+    <p lang="en">A small pool is 5 m long and 3 m wide, and the water is 2 m deep. How many cubic metres of water are in it?</p>
+      <span class="eq">5 × 3 × 2 =</span>
+      <mq-fill answer="30" expr="5*3*2" hint-zh="水深就是高。" hint-en="The depth is the height."></mq-fill>
+      <span lang="zh">立方米</span><span lang="en">m³</span>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">带孩子用卷尺在墙角比出 1 米 × 1 米 × 1 米，看看能钻进去几个人，对立方米就有感觉了。1 立方米等于 100 × 100 × 100 = 1000000 立方厘米，不是 100，可以让孩子猜一猜再算。</p>
+    <p lang="en">Mark out 1 m × 1 m × 1 m in a corner with a tape measure and see how many people fit. One cubic metre is 100 × 100 × 100 = 1,000,000 cm³, not 100. Let your child guess first.</p>
+  </details>
+</section>
+
+<section class="kp advanced" id="adv">
+  <h2><span class="num">★</span><span lang="zh">拔高：求没告诉你的边，和装水</span><span lang="en">Challenge: Missing Edges and Water</span><span class="tag"><span lang="zh">选做</span><span lang="en">Optional</span></span></h2>
+  <h3 class="sub"><span lang="zh">① 知道体积，求高</span><span lang="en">① From volume back to height</span></h3>
+  <div class="explain">
+    <p lang="zh">往长 20 厘米、宽 12 厘米的鱼缸里倒 2400 立方厘米的水。水有多深？</p>
+    <p lang="en">You pour 2400 cm³ of water into a fish tank 20 cm long and 12 cm wide. How deep is the water?</p>
+    <p class="key" lang="zh">1 厘米深的一层水是 20 × 12 = 240 立方厘米。<br>2400 里有几个 240？2400 ÷ 240 = 10，所以水深 10 厘米。</p>
+    <p class="key" lang="en">A layer 1 cm deep holds 20 × 12 = 240 cm³.<br>How many 240s are in 2400? 2400 ÷ 240 = 10, so the water is 10 cm deep.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">一盒积木的体积是 360 立方厘米，长 10 厘米，宽 6 厘米。高是多少厘米？</p>
+    <p lang="en">A box of blocks has a volume of 360 cm³. It is 10 cm long and 6 cm wide. How many centimetres high is it?</p>
+      <mq-fill answer="6" expr="360/(10*6)" hint-zh="先算一层有多少：10 × 6。" hint-en="Find one layer first: 10 × 6."></mq-fill>
+      <span lang="zh">厘米</span><span lang="en">cm</span>
+    </div>
+  </div>
+  <h3 class="sub"><span lang="zh">② 立方厘米和毫升</span><span lang="en">② Cubic centimetres and millilitres</span></h3>
+  <div class="explain">
+    <p lang="zh">饮料瓶上写的是毫升，盒子算出来的是立方厘米。它们有什么关系？</p>
+    <p lang="en">Drinks are labelled in millilitres, but we work out boxes in cubic centimetres. How are they linked?</p>
+    <p class="key" lang="zh">1 立方厘米的小盒子，正好装 1 毫升水。<br>所以 1000 立方厘米 = 1000 毫升 = 1 升。</p>
+    <p class="key" lang="en">A box of 1 cm³ holds exactly 1 mL of water.<br>So 1000 cm³ = 1000 mL = 1 L.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">一个果汁盒从里面量，长 10 厘米，宽 6 厘米，高 20 厘米。它能装多少升果汁？</p>
+    <p lang="en">Inside, a juice carton is 10 cm long, 6 cm wide and 20 cm high. How many litres of juice does it hold?</p>
+      <mq-fill answer="1.2" expr="10*6*20/1000" hint-zh="先算出多少立方厘米，也就是多少毫升，再除以 1000。" hint-en="Find the cubic centimetres, which are also millilitres, then divide by 1000."></mq-fill>
+      <span lang="zh">升</span><span lang="en">L</span>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">可以真的做个实验：量一量空牛奶盒的长、宽、高，算出体积，再和盒子上印的毫升数比一比。会有一点差别，因为盒子鼓起来或者没有装满，这正好可以讨论。</p>
+    <p lang="en">Try it for real: measure an empty milk carton, work out its volume and compare it with the millilitres printed on it. There will be a small difference because cartons bulge or are not quite full, which is worth talking about.</p>
+  </details>
+</section>
+
+<section class="kp capstone" id="cap">
+  <h2><span class="num">🏁</span><span lang="zh">综合练习</span><span lang="en">Putting It Together</span></h2>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">领奖台由两块长方体叠成。下面一块长 6 分米、宽 4 分米、高 2 分米，上面一块长 3 分米、宽 4 分米、高 2 分米。一共多少立方分米？（1 分米 = 10 厘米）</p>
+    <p lang="en">A winners' stand is made of two cuboids. The lower one is 6 dm long, 4 dm wide and 2 dm high. The upper one is 3 dm long, 4 dm wide and 2 dm high. What is the total volume in cubic decimetres? (1 dm = 10 cm)</p>
+      <mq-fill answer="72" expr="6*4*2+3*4*2" hint-zh="分开算两块的体积，再加起来。" hint-en="Work out each cuboid, then add."></mq-fill>
+      <span lang="zh">立方分米</span><span lang="en">dm³</span>
+    </div>
+    <div class="q">
+      <p lang="zh">纸箱从里面量，长 10 厘米，宽 8 厘米，高 6 厘米。最多能整齐地装下几个棱长 2 厘米的方块？</p>
+    <p lang="en">Inside, a box is 10 cm long, 8 cm wide and 6 cm high. How many cubes with 2 cm edges can be packed neatly inside?</p>
+      <mq-fill answer="60" expr="(10/2)*(8/2)*(6/2)" hint-zh="先算每边能放几个：10 ÷ 2、8 ÷ 2、6 ÷ 2。" hint-en="Find how many fit along each edge: 10 ÷ 2, 8 ÷ 2 and 6 ÷ 2."></mq-fill>
+      <span lang="zh">个</span><span lang="en">cubes</span>
+    </div>
+  </div>
+</section>
+
+<section class="summary">
+  <h2><span lang="zh">小结</span><span lang="en">Summary</span></h2>
+  <ul lang="zh">
+    <li>体积是物体占多大的空间。棱长 1 厘米的正方体是 1 立方厘米。</li>
+    <li>长 × 宽是一层有几块，再乘高就是一共几块。</li>
+    <li>大东西用立方米。计算时三条边的单位要一样。</li>
+  </ul>
+  <ul lang="en">
+    <li>Volume is the space something takes up. A cube with 1 cm edges is 1 cm³.</li>
+    <li>Length × width is one layer. Times the height gives them all.</li>
+    <li>Use cubic metres for big things. All three edges must use the same unit.</li>
+  </ul>
+  <button class="btn ghost reset-lesson" type="button"><span lang="zh">重新做一遍</span><span lang="en">Start over</span></button>
+</section>
+
+</main>
+<script type="module" src="../assets/core/lesson.js"></script>
+</body>
+</html>

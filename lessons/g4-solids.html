@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>立体图形 · Solid Figures</title>
+<link rel="stylesheet" href="../assets/lesson.css">
+</head>
+<body class="g4" data-lesson="g4-solids">
+
+<header class="lesson-head">
+  <div class="crumb"><a href="../index.html"><span lang="zh">← 全部课程</span><span lang="en">← All lessons</span></a></div>
+  <h1><span lang="zh">立体图形</span><span lang="en">Solid Figures</span></h1>
+  <button class="lang-toggle" type="button"></button>
+  <p class="meta"><span lang="zh">四年级 · 约 30 分钟</span><span lang="en">Grade 4 · about 30 minutes</span></p>
+</header>
+
+<nav class="progress" aria-label="Progress"></nav>
+
+<main>
+
+<section class="goals">
+  <h2><span lang="zh">这节课学什么</span><span lang="en">What we will learn</span></h2>
+  <ul lang="zh">
+    <li>数出面、棱和顶点</li>
+    <li>分清棱柱、棱锥、圆柱和圆锥</li>
+    <li>判断展开图能不能折成正方体</li>
+    <li>数出堆在一起的小方块</li>
+  </ul>
+  <ul lang="en">
+    <li>Count faces, edges and vertices</li>
+    <li>Tell prisms, pyramids, cylinders and cones apart</li>
+    <li>Decide whether a net makes a cube</li>
+    <li>Count stacked cubes, even the hidden ones</li>
+  </ul>
+</section>
+
+<section class="kp" id="kp1">
+  <h2><span class="num">1</span><span lang="zh">面、棱、顶点</span><span lang="en">Faces, Edges and Vertices</span></h2>
+  <div class="explain">
+    <p lang="zh">拿一个纸巾盒摸一摸：平平的地方、长长的边、尖尖的角，各有名字。</p>
+    <p lang="en">Pick up a tissue box and feel it. The flat parts, the long sides and the sharp corners all have names.</p>
+    <p class="key" lang="zh">平平的部分叫<span class="term">面</span>。两个面相交的线叫<span class="term">棱</span>。棱相交的点叫<span class="term">顶点</span>。</p>
+    <p class="key" lang="en">A flat part is a <span class="term">face</span>. Two faces meet along an <span class="term">edge</span>. Edges meet at a <span class="term">vertex</span> (more than one: vertices).</p>
+    <p lang="zh">画在纸上时，被挡住的棱用虚线表示。</p>
+    <p lang="en">In a drawing, the edges hidden behind are shown as dashed lines.</p>
+  </div>
+  <div class="visual">
+    <mq-solid shapes="cuboid" count></mq-solid>
+    <p class="try" lang="zh">用手指拖动盒子转一转，再按"数面""数棱""数顶点"，一个一个地数。</p>
+    <p class="try" lang="en">Drag the box to turn it. Then count its faces, edges and vertices one at a time.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">用牙签和软糖搭一个长方体框架：软糖放在顶点，牙签当棱。要几颗软糖？</p>
+    <p lang="en">Build the frame of a cuboid from sweets and toothpicks, with sweets at the corners and toothpicks as edges. How many sweets do you need?</p>
+      <mq-fill answer="8" expr="4*2" hint-zh="上面有 4 个顶点，下面也有 4 个。" hint-en="There are 4 corners on top and 4 below."></mq-fill>
+      <span lang="zh">颗</span><span lang="en">sweets</span>
+    </div>
+    <div class="q">
+      <p lang="zh">还是这个框架，要几根牙签？</p>
+    <p lang="en">For the same frame, how many toothpicks do you need?</p>
+      <mq-fill answer="12" expr="4*3" hint-zh="上面 4 根，下面 4 根，竖着的还有 4 根。" hint-en="4 on top, 4 below and 4 standing up."></mq-fill>
+      <span lang="zh">根</span><span lang="en">toothpicks</span>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">数的时候容易漏掉背面的，或者重复数。教孩子分组数：上面几条、下面几条、竖着几条。真的用牙签和软糖搭一个，比看图清楚得多。</p>
+    <p lang="en">It is easy to miss the ones at the back or count twice. Count in groups: the top, the bottom, the upright ones. Building one from toothpicks and sweets is clearer than any picture.</p>
+  </details>
+</section>
+
+<section class="kp" id="kp2">
+  <h2><span class="num">2</span><span lang="zh">认识立体图形</span><span lang="en">Naming Solid Shapes</span></h2>
+  <div class="explain">
+    <p lang="zh">帐篷、金字塔、罐头、冰淇淋筒，形状各不相同。怎样分清它们？</p>
+    <p lang="en">A tent, a pyramid, a tin can and an ice cream cone all look different. How do we tell them apart?</p>
+    <p class="key" lang="zh"><b>棱柱</b>：两头是一样的图形，侧面都是长方形。两头是三角形，就叫三棱柱。<br><b>棱锥</b>：只有一个底，侧面都是三角形，尖尖地聚到一个顶点。<br><b>圆柱、圆锥</b>：有弯曲的面，所以能滚动。</p>
+    <p class="key" lang="en"><b>Prism</b>: two matching ends joined by rectangles. With triangles at the ends it is a triangular prism.<br><b>Pyramid</b>: one base, with triangles that meet at a point.<br><b>Cylinder and cone</b>: they have a curved surface, so they can roll.</p>
+  </div>
+  <div class="visual">
+    <mq-solid shapes="triprism,pyramid,cylinder,cone"></mq-solid>
+    <p class="try" lang="zh">换一换图形，再转一转。从正上方看，它们各像什么？</p>
+    <p class="try" lang="en">Switch shapes and turn them. What does each one look like from right above?</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">这种帐篷是三棱柱：前后是三角形，另外还有地面和两块斜坡。它一共有几个面？</p>
+    <p lang="en">This kind of tent is a triangular prism: a triangle at the front and back, a floor and two sloping sides. How many faces does it have?</p>
+      <mq-fill answer="5" expr="2+3" hint-zh="2 个三角形，加上 3 个长方形。" hint-en="2 triangles and 3 rectangles."></mq-fill>
+      <span lang="zh">个</span><span lang="en">faces</span>
+    </div>
+    <div class="q">
+      <p lang="zh">一个东西有两个一样大的圆形平面，放倒了会滚。它可能是什么？</p>
+    <p lang="en">An object has two flat circles of the same size, and it rolls on its side. What could it be?</p>
+      <mq-choice hint-zh="两头都是圆形，一样大，中间是弯的面。" hint-en="Both ends are equal circles with a curved surface between them."><button><span lang="zh">冰淇淋筒</span><span lang="en">An ice cream cone</span></button><button><span lang="zh">骰子</span><span lang="en">A dice</span></button><button data-correct><span lang="zh">罐头</span><span lang="en">A tin can</span></button></mq-choice>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">在家里做一次"寻找立体图形"：每种图形找一样东西。分棱柱和棱锥时，只看一点就够：是两头一样，还是聚成一个尖。</p>
+    <p lang="en">Go on a shape hunt at home and find one object for each solid. To tell a prism from a pyramid, one question is enough: do both ends match, or does it come to a point?</p>
+  </details>
+</section>
+
+<section class="kp" id="kp3">
+  <h2><span class="num">3</span><span lang="zh">展开图</span><span lang="en">Nets</span></h2>
+  <div class="explain">
+    <p lang="zh">把一个正方体纸盒沿着棱剪开、铺平，得到的图形叫<span class="term">展开图</span>。做包装盒就是先印好展开图，再折起来。</p>
+    <p lang="en">Cut a cube-shaped box along some edges and lay it flat. The flat shape is called a <span class="term">net</span>. Packaging is printed as a net first and then folded.</p>
+    <p class="key" lang="zh">正方体有 6 个面，所以展开图要有 6 个正方形。<br>但是有 6 个还不够：折起来以后，不能有两个面叠在一起。</p>
+    <p class="key" lang="en">A cube has 6 faces, so its net needs 6 squares.<br>But 6 squares are not enough: when folded, no two may land in the same place.</p>
+  </div>
+  <div class="visual">
+    <mq-net cells="1-2,2-1,2-2,2-3,2-4,3-2;1-1,1-2,2-2,2-3,3-3,3-4;1-1,1-3,2-1,2-2,2-3,2-4;1-1,2-1,2-2,2-3,2-4,3-4"></mq-net>
+    <p class="try" lang="zh">先猜能不能折成正方体，再按"折起来"。一共有 4 个。</p>
+    <p class="try" lang="en">Guess whether it makes a cube, then press "Fold it up". There are 4 to try.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">想做一个装礼物的正方体盒子，用哪张展开图？</p>
+    <p lang="en">You want to make a cube-shaped gift box. Which net works?</p>
+      <mq-choice hint-zh="一排 4 个绕一圈，正好是四周。剩下的 2 个要一个在上，一个在下。" hint-en="A row of 4 goes all the way round. The other 2 must close the top and the bottom."><button><mq-net cells="1-1,1-2,1-3,1-4,1-5,2-1" flat></mq-net></button><button data-correct><mq-net cells="1-1,2-1,2-2,2-3,2-4,3-3" flat></mq-net></button><button><mq-net cells="1-2,1-4,2-1,2-2,2-3,2-4" flat></mq-net></button></mq-choice>
+    </div>
+    <div class="q">
+      <p lang="zh">把这张展开图折成骰子，和 <b>2</b> 相对的是几？</p>
+    <p lang="en">Fold this net into a dice. Which number is opposite the <b>2</b>?</p>
+      <mq-net cells="1-2,2-1,2-2,2-3,2-4,3-2" labels data-of="2" flat></mq-net>
+      <mq-fill answer="4" hint-zh="在一排里，隔一个的两个面折起来正好相对。" hint-en="In a row, squares with one square between them end up opposite."></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">光靠想象很难，这很正常。用方格纸剪几个真的折一折，或者拆开一个牛奶盒看看。正方体的展开图一共有 11 种，喜欢挑战的孩子可以试着找一找。</p>
+    <p lang="en">Picturing this is hard, and that is normal. Cut nets from squared paper and fold them, or open out a milk carton. A cube has exactly 11 different nets. Children who like a challenge can try to find them all.</p>
+  </details>
+</section>
+
+<section class="kp" id="kp4">
+  <h2><span class="num">4</span><span lang="zh">数小方块</span><span lang="en">Counting Cubes</span></h2>
+  <div class="explain">
+    <p lang="zh">搬家公司把一样大的箱子堆在墙角。有的箱子被挡住了，怎么知道一共有几个？</p>
+    <p lang="en">Movers stack equal boxes in a corner. Some boxes are hidden. How can we tell how many there are?</p>
+    <p class="key" lang="zh">上面的箱子不会悬空，下面一定有箱子托着。所以可以一层一层地数，再加起来。</p>
+    <p class="key" lang="en">A box cannot float, so there must be boxes under it. Count layer by layer, then add.</p>
+  </div>
+  <div class="visual">
+    <mq-cubes heights="3,2;2,1"></mq-cubes>
+    <p class="try" lang="zh">先数一数能看见几个，再按"一层一层拆开"，看看藏着几个。</p>
+    <p class="try" lang="en">Count the ones you can see. Then pull the layers apart to find the hidden ones.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">墙角堆着这些箱子，一共有几个？</p>
+    <p lang="en">These boxes are stacked in a corner. How many are there?</p>
+      <mq-cubes heights="3,2,1;2,1,1" data-count nocaption readonly></mq-cubes>
+      <mq-fill answer="10" expr="6+3+1" hint-zh="最下面一层有 6 个，第二层有 3 个，最上面有 1 个。" hint-en="There are 6 in the bottom layer, 3 in the next and 1 on top."></mq-fill>
+    </div>
+    <div class="q">
+      <p lang="zh">再放几个小方块，就能拼成一个每边 2 块的大正方体？</p>
+    <p lang="en">How many more small cubes would make a big cube, 2 along each edge?</p>
+      <mq-cubes heights="2,1;1,1" nocaption readonly></mq-cubes>
+      <mq-fill answer="3" expr="2*2*2-5" hint-zh="大正方体一共要 8 块。现在有几块？" hint-en="The big cube needs 8. How many are there now?"></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">另一个好办法是从正上方看：在每个位置写下这一摞有几个，再加起来。用积木搭出图上的样子验证一下。这里的图都默认没有悬空的方块。</p>
+    <p lang="en">Another good way is to look from above: write how many are in each pile, then add. Check by building it with blocks. In these pictures no cube is floating.</p>
+  </details>
+</section>
+
+<section class="kp advanced" id="adv">
+  <h2><span class="num">★</span><span lang="zh">拔高：两个有趣的发现</span><span lang="en">Challenge: Two Surprises</span><span class="tag"><span lang="zh">选做</span><span lang="en">Optional</span></span></h2>
+  <h3 class="sub"><span lang="zh">① 面、顶点和棱的秘密</span><span lang="en">① A secret about faces, vertices and edges</span></h3>
+  <div class="explain">
+    <p lang="zh">看看这三个图形的数，你能发现什么？</p>
+    <p lang="en">Look at the numbers for these three shapes. What do you notice?</p>
+    <div class="names wide"><span><b><span lang="zh">长方体</span><span lang="en">Cuboid</span></b><span lang="zh">6 面 · 8 顶点 · 12 棱</span><span lang="en">6 faces, 8 vertices, 12 edges</span></span><span><b><span lang="zh">三棱柱</span><span lang="en">Triangular prism</span></b><span lang="zh">5 面 · 6 顶点 · 9 棱</span><span lang="en">5 faces, 6 vertices, 9 edges</span></span><span><b><span lang="zh">四棱锥</span><span lang="en">Square pyramid</span></b><span lang="zh">5 面 · 5 顶点 · 8 棱</span><span lang="en">5 faces, 5 vertices, 8 edges</span></span></div>
+    <p class="key" lang="zh">面数 + 顶点数，总是比棱数多 2：<br>6 + 8 = 14，12 + 2 = 14。另外两个也是这样。</p>
+    <p class="key" lang="en">Faces + vertices is always 2 more than the edges:<br>6 + 8 = 14 and 12 + 2 = 14. The other two work as well.</p>
+    <p lang="zh">这是数学家欧拉发现的，对平面围成的、没有凹进去的立体图形都成立。</p>
+    <p lang="en">The mathematician Euler noticed this. It is true for every solid with flat faces that does not cave in.</p>
+  </div>
+  <div class="visual">
+    <mq-solid shapes="hexprism" count></mq-solid>
+    <p class="try" lang="zh">没削过的六角铅笔是六棱柱。数一数它的面和顶点。</p>
+    <p class="try" lang="en">An unsharpened six-sided pencil is a hexagonal prism. Count its faces and vertices.</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">六棱柱有 8 个面、12 个顶点。不数，用上面的规律算出它有几条棱。</p>
+    <p lang="en">A hexagonal prism has 8 faces and 12 vertices. Without counting, use the rule to find how many edges it has.</p>
+      <mq-fill answer="18" expr="8+12-2" hint-zh="面数 + 顶点数 − 2 就是棱数。" hint-en="Faces + vertices − 2 gives the edges."></mq-fill>
+    </div>
+  </div>
+  <h3 class="sub"><span lang="zh">② 涂颜色的大方块</span><span lang="en">② The painted cube</span></h3>
+  <div class="explain">
+    <p lang="zh">一块大正方体蛋糕，六个面都抹上奶油，再切成 27 个小方块。有的小块三面有奶油，有的一点也没有。</p>
+    <p lang="en">A big cube of cake is iced on all six faces, then cut into 27 small cubes. Some pieces have icing on three faces and some have none.</p>
+    <p class="key" lang="zh">小块在哪里，决定了它有几面奶油：在角上有 3 面，在棱的中间有 2 面，在面的中间有 1 面，在最里面有 0 面。</p>
+    <p class="key" lang="en">Where a piece sits decides its icing: 3 faces at a corner, 2 in the middle of an edge, 1 in the middle of a face and 0 right inside.</p>
+  </div>
+  <div class="visual">
+    <mq-cubes l="3" w="3" h="3" nocaption></mq-cubes>
+    <p class="try" lang="zh">拆开看看，最里面的那一块在哪里？</p>
+    <p class="try" lang="en">Pull it apart. Where is the piece right inside?</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">有几个小块正好三面有奶油？</p>
+    <p lang="en">How many pieces have icing on exactly three faces?</p>
+      <mq-fill answer="8" hint-zh="三面有奶油的在角上。正方体有几个角？" hint-en="They are at the corners. How many corners does a cube have?"></mq-fill>
+    </div>
+  </div>
+  <details class="parent-tip">
+    <summary><span lang="zh">家长提示</span><span lang="en">For parents</span></summary>
+    <p lang="zh">第一个发现叫欧拉公式，让孩子自己拿别的图形去验证，比记住它更有意思。第二题可以继续问：两面的有几个（12），一面的有几个（6），没有奶油的有几个（1）？加起来正好是 27。</p>
+    <p lang="en">The first surprise is called Euler's formula. Testing it on other shapes is more fun than memorising it. For the cake, keep asking: how many have two iced faces (12), one (6) or none (1)? With the 8 corners that makes 27.</p>
+  </details>
+</section>
+
+<section class="kp capstone" id="cap">
+  <h2><span class="num">🏁</span><span lang="zh">综合练习</span><span lang="en">Putting It Together</span></h2>
+  <div class="practice">
+    <div class="q">
+      <p lang="zh">猜一猜：它有 5 个面，其中 1 个是正方形，另外 4 个是三角形。它是什么？</p>
+    <p lang="en">Riddle: it has 5 faces. One is a square and four are triangles. What is it?</p>
+      <mq-choice hint-zh="侧面都是三角形，说明它们会聚到一个尖。" hint-en="The sides are all triangles, so they meet at a point."><button><span lang="zh">三棱柱</span><span lang="en">Triangular prism</span></button><button data-correct><span lang="zh">四棱锥</span><span lang="en">Square pyramid</span></button><button><span lang="zh">正方体</span><span lang="en">Cube</span></button></mq-choice>
+    </div>
+    <div class="q">
+      <p lang="zh">用铁丝做一个正方体灯笼框架，每条棱长 5 厘米。至少要多少厘米铁丝？</p>
+    <p lang="en">You make a cube-shaped lantern frame from wire. Each edge is 5 cm. How many centimetres of wire do you need at least?</p>
+      <mq-fill answer="60" expr="12*5" hint-zh="正方体有 12 条棱，每条一样长。" hint-en="A cube has 12 edges, all the same length."></mq-fill>
+      <span lang="zh">厘米</span><span lang="en">cm</span>
+    </div>
+  </div>
+</section>
+
+<section class="summary">
+  <h2><span lang="zh">小结</span><span lang="en">Summary</span></h2>
+  <ul lang="zh">
+    <li>面和面相交成棱，棱和棱相交成顶点。长方体有 6 个面、12 条棱、8 个顶点。</li>
+    <li>棱柱两头一样，棱锥聚成一个尖，圆柱和圆锥有弯曲的面。</li>
+    <li>展开图折起来，6 个面不能重叠。</li>
+    <li>数方块：一层一层数，别忘了被挡住的。</li>
+  </ul>
+  <ul lang="en">
+    <li>Faces meet at edges and edges meet at vertices. A cuboid has 6 faces, 12 edges and 8 vertices.</li>
+    <li>A prism has matching ends, a pyramid comes to a point, and cylinders and cones have a curved surface.</li>
+    <li>When a net folds up, its 6 squares must not overlap.</li>
+    <li>Count cubes layer by layer and remember the hidden ones.</li>
+  </ul>
+  <button class="btn ghost reset-lesson" type="button"><span lang="zh">重新做一遍</span><span lang="en">Start over</span></button>
+</section>
+
+</main>
+<script type="module" src="../assets/core/lesson.js"></script>
+</body>
+</html>

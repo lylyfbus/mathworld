@@ -17,6 +17,10 @@ import '../widgets/column-calc.js';
 import '../widgets/unit-box.js';
 import '../widgets/fold.js';
 import '../widgets/mirror-grid.js';
+import '../widgets/ten-steps.js';
+import '../widgets/solid.js';
+import '../widgets/net.js';
+import '../widgets/cubes.js';
 
 initLang();
 if (user) {

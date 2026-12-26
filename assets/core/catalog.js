@@ -11,6 +11,10 @@ export const COURSES = [
         { id: 'g1-ordinal-numbers', zh: '第几', en: 'Ordinal Numbers', mins: 30 },
         { id: 'g1-numbers-to-20', zh: '20 以内的数', en: 'Numbers to 20', mins: 30 },
       ] },
+      { zh: '20 以内的加减法', en: 'Adding and Subtracting within 20', lessons: [
+        { id: 'g1-addition-within-20', zh: '20 以内的加法', en: 'Addition within 20', mins: 30 },
+        { id: 'g1-subtraction-within-20', zh: '20 以内的减法', en: 'Subtraction within 20', mins: 30 },
+      ] },
     ],
   },
   {
@@ -23,6 +27,8 @@ export const COURSES = [
       { zh: '测量和图形', en: 'Measurement and Shapes', lessons: [
         { id: 'g4-measures', zh: '计量单位的乘除', en: 'Multiplying and Dividing Measures', mins: 30 },
         { id: 'g4-symmetry', zh: '对称', en: 'Symmetry', mins: 30 },
+        { id: 'g4-solids', zh: '立体图形', en: 'Solid Figures', mins: 30 },
+        { id: 'g4-volume', zh: '体积', en: 'Volume', mins: 30 },
       ] },
     ],
   },
