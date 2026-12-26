@@ -6,6 +6,7 @@ import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { evalExpr, cmp } from '../assets/core/decimal.js';
 import { parseAnswer } from '../assets/core/check.js';
+import { COURSES, lessonsOf } from '../assets/core/catalog.js';
 
 const dir = fileURLToPath(new URL('../lessons/', import.meta.url));
 const files = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.html') && !f.startsWith('_')) : [];
@@ -15,6 +16,10 @@ const count = (s, re) => (s.match(re) || []).length;
 
 test('lesson scan runs', () => {
   assert.ok(Array.isArray(files));
+});
+
+test('every catalog lesson has a page', () => {
+  for (const l of COURSES.flatMap(lessonsOf)) assert.ok(files.includes(l.id + '.html'), l.id);
 });
 
 for (const file of files) {
@@ -52,10 +57,11 @@ for (const file of files) {
     }
   });
 
-  test(`${file}: is listed on the home page`, () => {
-    const home = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  test(`${file}: is in the catalog under the same title`, () => {
     const id = file.replace('.html', '');
-    assert.ok(home.includes(`href="lessons/${file}" data-lesson="${id}"`));
+    const entry = COURSES.flatMap(lessonsOf).find((l) => l.id === id);
+    assert.ok(entry, 'missing from assets/core/catalog.js');
+    assert.ok(html.includes(`<title>${entry.zh} · ${entry.en}</title>`));
     assert.ok(html.includes(`data-lesson="${id}"`));
   });
 

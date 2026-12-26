@@ -24,7 +24,8 @@ languages are present, and that each lesson follows the section structure.
 
 ## Layout
 
-- `index.html`: home page
+- `index.html`: home page (carry on, pick a grade, lesson path)
+- `assets/core/catalog.js`: every grade, unit and lesson in learning order; add new lessons here
 - `lessons/`: one page per lesson
 - `assets/core/`: answer checking, exact decimal arithmetic, language toggle, progress
 - `assets/widgets/`: ten frame, number bond, number line, line-up, two ten frames, number cards, hundred grid, place-value chart, written arithmetic
