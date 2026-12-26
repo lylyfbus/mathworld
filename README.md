@@ -31,6 +31,6 @@ languages are present, and that each lesson follows the section structure.
 - `assets/core/`: answer checking, exact decimal arithmetic, language toggle, progress
 - `assets/widgets/`: ten frame, number bond, number line, line-up, two ten frames, number cards, hundred grid, place-value chart, written arithmetic
 - `assets/core/store.js`, `account.js`, `merge.js`: progress on this device, syncing it with the account, combining two copies
-- `api/`: register, log in, change PIN, save progress
-- `scripts/admin.mjs`: create the tables, list students, reset a PIN, delete an account
+- `api/`: register, log in, change PIN, save progress; `api/_lib/setup.js` creates the tables on each deployment
+- `scripts/admin.mjs`: list students, reset a PIN, delete an account
 - `docs/`: design notes and the implementation plan

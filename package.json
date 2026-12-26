@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "vercel-build": "node api/_lib/setup.js"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.2"
