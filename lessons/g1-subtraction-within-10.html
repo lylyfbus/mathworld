@@ -49,19 +49,19 @@
   </div>
   <div class="visual">
     <mq-ten-frame a="7" mode="remove" caption></mq-ten-frame>
-    <p class="try" lang="zh">点一下圆片就是拿走它。拿走 2 个，看看算式。</p>
-    <p class="try" lang="en">Tap a counter to take it away. Take away 2 and read the number sentence.</p>
+    <p class="try" lang="zh">圆片就是饼干，点一下就是吃掉它。吃掉 2 块，看看算式。</p>
+    <p class="try" lang="en">The counters are cookies. Tap one to eat it. Eat 2 and read the number sentence.</p>
   </div>
   <div class="practice">
     <div class="q">
-      <p lang="zh">在上面的十格板上按"重来"，再拿走 3 个。还剩几个？</p>
-      <p lang="en">Press Reset on the ten frame above, then take away 3. How many are left?</p>
+      <p lang="zh">盘子里又有 7 块饼干，这次吃掉 3 块。在上面的十格板上按"重来"，再试一试。还剩几块？</p>
+      <p lang="en">The plate has 7 cookies again. This time we eat 3. Press Reset on the ten frame above and try it. How many are left?</p>
       <span class="eq">7 − 3 =</span>
       <mq-fill answer="4" expr="7-3" hint-zh="拿走 3 个以后，数一数还没被划掉的圆片。" hint-en="After taking 3 away, count the counters that are not crossed out."></mq-fill>
     </div>
     <div class="q">
-      <p lang="zh">这里有 9 个圆片。拿走 4 个，再按"检查"。</p>
-      <p lang="en">Here are 9 counters. Take away 4, then press Check.</p>
+      <p lang="zh">树上有 9 只小鸟，飞走了 4 只。把圆片当作小鸟，拿走 4 只，再按"检查"。</p>
+      <p lang="en">There are 9 birds in a tree and 4 fly away. The counters are birds. Take away 4, then press Check.</p>
       <mq-ten-frame id="frame1" a="9" mode="remove"></mq-ten-frame>
       <mq-task for="frame1" answer="5" expr="9-4" hint-zh="要划掉正好 4 个。点错了可以再点一下放回去。" hint-en="Cross out exactly 4. Tap a counter again to put it back."></mq-task>
     </div>
@@ -77,25 +77,29 @@
 <section class="kp" id="kp2">
   <h2><span class="num">2</span><span lang="zh">用分与合做减法</span><span lang="en">Subtract with a Number Bond</span></h2>
   <div class="explain">
-    <p lang="zh">8 分成 3 和 5。从 8 里拿走 3 这一部分，剩下的就是另一部分 5。</p>
-    <p lang="en">8 splits into 3 and 5. Take the part 3 away from 8, and the other part, 5, is left.</p>
+    <p lang="zh">盒子里有 8 支彩笔，3 支是红的，其余是蓝的。蓝的有几支？</p>
+    <p lang="en">A box has 8 pens. 3 are red and the rest are blue. How many are blue?</p>
+    <p lang="zh">8 分成 3 和 5。从 8 支里拿走 3 支红的，剩下的就是 5 支蓝的。</p>
+    <p lang="en">8 splits into 3 and 5. Take the 3 red pens away from the 8, and the 5 blue pens are left.</p>
     <p><span class="eq">8 − 3 = 5</span></p>
     <p class="key" lang="zh">减法就是：知道整体和一部分，找另一部分。</p>
     <p class="key" lang="en">Subtracting is: we know the whole and one part, and we find the other part.</p>
   </div>
   <div class="visual">
     <mq-number-bond whole="8" a="3" b="5" readonly></mq-number-bond>
-    <p class="try" lang="zh">上面的 8 是整体，下面的 3 和 5 是两个部分。</p>
-    <p class="try" lang="en">The 8 on top is the whole. The 3 and 5 below are the two parts.</p>
+    <p class="try" lang="zh">8 是所有的彩笔，3 是红的，5 是蓝的。</p>
+    <p class="try" lang="en">8 is all the pens, 3 is the red ones and 5 is the blue ones.</p>
   </div>
   <div class="practice">
     <div class="q">
-      <p lang="zh">算 6 − 4：6 是整体，4 是一部分。另一部分是几？</p>
-      <p lang="en">Find 6 − 4: 6 is the whole and 4 is one part. What is the other part?</p>
+      <p lang="zh">6 个人去公园，4 个是小孩，其余是大人。大人有几个？算 6 − 4。</p>
+      <p lang="en">6 people go to the park. 4 are children and the rest are adults. How many adults? Find 6 − 4.</p>
       <mq-number-bond id="bond1" whole="6" a="4" b="?"></mq-number-bond>
       <mq-task for="bond1" answer="2" expr="6-4" hint-zh="4 和几合起来是 6？" hint-en="4 and what make 6?"></mq-task>
     </div>
     <div class="q">
+      <p lang="zh">打保龄球，10 个球瓶倒了 7 个。还站着几个？</p>
+      <p lang="en">You bowl at 10 pins and knock down 7. How many are still standing?</p>
       <span class="eq">10 − 7 =</span>
       <mq-fill answer="3" expr="10-7" hint-zh="想一想凑十：7 和几是好朋友？" hint-en="Think of making 10: what is the partner of 7?"></mq-fill>
     </div>
@@ -111,8 +115,8 @@
 <section class="kp" id="kp3">
   <h2><span class="num">3</span><span lang="zh">倒着数</span><span lang="en">Counting Back</span></h2>
   <div class="explain">
-    <p lang="zh">减去的数很小（1、2、3）时，可以倒着数。</p>
-    <p lang="en">When we subtract a small number (1, 2 or 3), we can count back.</p>
+    <p lang="zh">你有 9 元，买一支 3 元的笔，还剩几元？减去的数很小（1、2、3）时，可以倒着数。</p>
+    <p lang="en">You have 9 dollars and buy a pen for 3. How much is left? When we subtract a small number (1, 2 or 3), we can count back.</p>
     <p class="key" lang="zh">算 9 − 3：把 9 记在心里，往回数 3 个：8、7、6。所以 9 − 3 = 6。</p>
     <p class="key" lang="en">For 9 − 3: keep 9 in your head and count back 3: 8, 7, 6. So 9 − 3 = 6.</p>
     <p lang="zh">在数线上，小青蛙往回跳：每跳一步就是少 1。</p>
@@ -125,12 +129,14 @@
   </div>
   <div class="practice">
     <div class="q">
+      <p lang="zh">你在 9 楼坐电梯，往下 3 层。到了几楼？</p>
+      <p lang="en">You get in a lift on floor 9 and go down 3 floors. Which floor are you on?</p>
       <span class="eq">9 − 3 =</span>
       <mq-fill answer="6" expr="9-3" hint-zh="青蛙从 9 出发，往回跳 3 步，停在哪个数上？" hint-en="The frog starts on 9 and jumps back 3 times. Where does it land?"></mq-fill>
     </div>
     <div class="q">
-      <p lang="zh">算 7 − 2：青蛙从 7 出发。让它跳到答案上，再按"检查"。</p>
-      <p lang="en">Find 7 − 2: the frog starts on 7. Make it jump to the answer, then press Check.</p>
+      <p lang="zh">冰箱里有 7 瓶酸奶，喝掉 2 瓶，还剩几瓶？青蛙从 7 出发，让它跳到答案上，再按"检查"。</p>
+      <p lang="en">There are 7 yogurts in the fridge and we eat 2. How many are left? The frog starts on 7. Make it jump to the answer, then press Check.</p>
       <mq-number-line id="line1" min="0" max="10" start="7" dir="back"></mq-number-line>
       <mq-task for="line1" answer="5" expr="7-2" hint-zh="减 2 就是往回跳 2 步。" hint-en="Subtracting 2 means 2 jumps back."></mq-task>
     </div>
@@ -146,14 +152,14 @@
 <section class="kp" id="kp4">
   <h2><span class="num">4</span><span lang="zh">加减是一家</span><span lang="en">Fact Families</span></h2>
   <div class="explain">
-    <p lang="zh">3、4、7 这三个数是一家人。用它们可以写出四道算式：</p>
-    <p lang="en">The numbers 3, 4 and 7 are a family. They give four number sentences:</p>
+    <p lang="zh">院子里有 3 只猫和 4 只狗，一共 7 只。3、4、7 这三个数是一家人，用它们可以写出四道算式：</p>
+    <p lang="en">There are 3 cats and 4 dogs in the yard: 7 pets in all. The numbers 3, 4 and 7 are a family. They give four number sentences:</p>
     <p class="key">
       <span class="eq">3 + 4 = 7</span>　<span class="eq">4 + 3 = 7</span><br>
       <span class="eq">7 − 3 = 4</span>　<span class="eq">7 − 4 = 3</span>
     </p>
-    <p lang="zh">所以会做加法，就会做减法：想 7 − 4，就想"4 加几等于 7"。</p>
-    <p lang="en">So if you can add, you can subtract: for 7 − 4, think "4 plus what equals 7?"</p>
+    <p lang="zh">7 只里拿走 4 只狗，剩下的就是 3 只猫。所以会做加法，就会做减法：想 7 − 4，就想"4 加几等于 7"。</p>
+    <p lang="en">Take the 4 dogs from the 7 pets and the 3 cats are left. So if you can add, you can subtract: for 7 − 4, think "4 plus what equals 7?"</p>
   </div>
   <div class="visual">
     <mq-number-bond whole="7" a="3" b="4" readonly></mq-number-bond>
@@ -162,14 +168,14 @@
   </div>
   <div class="practice">
     <div class="q">
-      <p lang="zh">已经知道 2 + 6 = 8，那么</p>
-      <p lang="en">We know 2 + 6 = 8. So</p>
+      <p lang="zh">桌上有 2 个红杯子和 6 个蓝杯子，一共 8 个。收走 6 个蓝的，还剩几个？</p>
+      <p lang="en">There are 2 red cups and 6 blue cups on the table: 8 in all. We put away the 6 blue ones. How many are left?</p>
       <span class="eq">8 − 6 =</span>
       <mq-fill answer="2" expr="8-6" hint-zh="2、6、8 是一家。8 拿走 6，剩下的是另一个数。" hint-en="2, 6 and 8 are a family. Take 6 from 8 and the other number is left."></mq-fill>
     </div>
     <div class="q">
-      <p lang="zh">哪一道算式和 5 + 4 = 9 是一家？</p>
-      <p lang="en">Which number sentence is in the same family as 5 + 4 = 9?</p>
+      <p lang="zh">花瓶里有 5 朵红花和 4 朵黄花，5 + 4 = 9。哪一道算式和它是一家？</p>
+      <p lang="en">A vase has 5 red flowers and 4 yellow ones: 5 + 4 = 9. Which number sentence is in the same family?</p>
       <mq-choice hint-zh="一家人用的是同样的三个数：5、4、9。" hint-en="A family uses the same three numbers: 5, 4 and 9.">
         <button>9 − 3 = 6</button>
         <button>5 − 4 = 1</button>
@@ -187,14 +193,31 @@
 <!-- advanced -->
 <section class="kp advanced" id="adv">
   <h2><span class="num">★</span><span lang="zh">拔高：缺了哪个数？多几个？</span><span lang="en">Challenge: Missing Numbers and "How Many More"</span><span class="tag"><span lang="zh">选做</span><span lang="en">Optional</span></span></h2>
+  <h3 class="sub"><span lang="zh">① 减法里缺了一个数</span><span lang="en">① A number is missing in a subtraction</span></h3>
   <div class="explain">
-    <p lang="zh">减法算式里也会缺数：</p>
-    <p lang="en">A number can be missing in a subtraction too:</p>
-    <p><span class="eq">□ − 3 = 4</span>　　<span class="eq">8 − □ = 5</span></p>
-    <p class="key" lang="zh">先找整体。□ − 3 = 4 里，□ 是整体：3 和 4 合起来是几？<br>8 − □ = 5 里，8 是整体：8 分成 5 和几？</p>
-    <p class="key" lang="en">Find the whole first. In □ − 3 = 4, □ is the whole: what do 3 and 4 make?<br>In 8 − □ = 5, 8 is the whole: 8 splits into 5 and what?</p>
-    <p lang="zh">减法还能用来<span class="term">比较</span>：红色有 7 个，黄色有 4 个。一个对一个排好，红色多出来的就是 7 − 4。</p>
-    <p lang="en">We also subtract to <span class="term">compare</span>: 7 red and 4 yellow. Match them one to one. The extra red ones are 7 − 4.</p>
+  <p lang="zh">盘子里有一些葡萄。你吃掉 3 颗，还剩 4 颗。原来有几颗？</p>
+  <p lang="en">There were some grapes on a plate. You ate 3 and 4 are left. How many were there at first?</p>
+    <p><span class="eq">□ − 3 = 4</span></p>
+  <p class="key" lang="zh">先找整体。□ 是原来所有的葡萄，也就是整体。吃掉的 3 颗和剩下的 4 颗，合起来就是它。</p>
+  <p class="key" lang="en">Find the whole first. □ is all the grapes at the start, so it is the whole. The 3 you ate and the 4 left go back together to make it.</p>
+  <p lang="zh">换一种缺法：你有 8 颗糖，送给朋友几颗后剩 5 颗，8 − □ = 5。这里 8 是整体，想：8 分成 5 和几？</p>
+  <p lang="en">The gap can be somewhere else: you have 8 sweets, give some to a friend and keep 5, so 8 − □ = 5. Here 8 is the whole. Think: 8 splits into 5 and what?</p>
+  </div>
+  <div class="practice">
+    <div class="q">
+  <p lang="zh">停车场开走了 3 辆车，还剩 4 辆。原来有几辆？</p>
+  <p lang="en">3 cars leave a car park and 4 are left. How many cars were there at first?</p>
+      <span class="eq">□ − 3 = 4，□ =</span>
+      <mq-fill answer="7" expr="3+4" hint-zh="□ 是整体。把开走的 3 辆和剩下的 4 辆合起来。" hint-en="□ is the whole. Put the 3 that left and the 4 still there back together."></mq-fill>
+    </div>
+  </div>
+  
+  <h3 class="sub"><span lang="zh">② 多几个？</span><span lang="en">② How many more?</span></h3>
+  <div class="explain">
+  <p lang="zh">乐乐有 7 个红气球，朵朵有 4 个黄气球。乐乐比朵朵多几个？</p>
+  <p lang="en">Leo has 7 red balloons and Mia has 4 yellow ones. How many more does Leo have?</p>
+  <p class="key" lang="zh">一个对一个排好，有 4 个红的找到了伙伴。从 7 个里去掉这 4 个，剩下的就是多出来的。所以<span class="term">比较</span>也用减法：7 − 4。</p>
+  <p class="key" lang="en">Match them one to one. 4 red ones find a partner. Take those 4 away from the 7, and what is left is the extra. So we also subtract to <span class="term">compare</span>: 7 − 4.</p>
   </div>
   <div class="visual">
     <div class="pair">
@@ -206,12 +229,8 @@
   </div>
   <div class="practice">
     <div class="q">
-      <span class="eq">□ − 3 = 4，□ =</span>
-      <mq-fill answer="7" expr="3+4" hint-zh="□ 是整体。把拿走的 3 和剩下的 4 合起来。" hint-en="□ is the whole. Put the 3 taken away and the 4 left back together."></mq-fill>
-    </div>
-    <div class="q">
-      <p lang="zh">红色有 7 个，黄色有 4 个。红色比黄色多几个？</p>
-      <p lang="en">There are 7 red and 4 yellow. How many more red than yellow?</p>
+  <p lang="zh">你 7 岁，弟弟 4 岁。你比弟弟大几岁？</p>
+  <p lang="en">You are 7 and your brother is 4. How many years older are you?</p>
       <mq-fill answer="3" expr="7-4" hint-zh="从 4 接着数到 7：5、6、7。数了几个？" hint-en="Count on from 4 to 7: 5, 6, 7. How many did you count?"></mq-fill>
     </div>
   </div>
